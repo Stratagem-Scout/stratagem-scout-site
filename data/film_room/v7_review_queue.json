@@ -1,0 +1,364 @@
+{
+  "game_id": "output",
+  "item_count": 25,
+  "items": [
+    {
+      "review_id": "rev_001",
+      "priority": "high",
+      "t_sec": 312.06,
+      "drive_number": 2,
+      "play_id": null,
+      "field": "missing_clip",
+      "current_value": null,
+      "reason": "Observed down jumped from expected 1 to 2 (1 play(s) unfilmed)",
+      "options": [
+        "Confirm Missing Clip",
+        "Fix Down"
+      ]
+    },
+    {
+      "review_id": "rev_002",
+      "priority": "high",
+      "t_sec": 565.88,
+      "drive_number": 4,
+      "play_id": null,
+      "field": "drive_down_drift",
+      "current_value": null,
+      "reason": "Drive #4 (Negaunee) ended in Punt after inferred down 1; logged 2 missing/unfilmed snap(s) to preserve down-distance integrity",
+      "options": [
+        "Confirm Missing Snaps",
+        "Change Outcome to Turnover",
+        "Fix Down"
+      ]
+    },
+    {
+      "review_id": "rev_003",
+      "priority": "high",
+      "t_sec": 673.12,
+      "drive_number": 6,
+      "play_id": null,
+      "field": "drive_down_drift",
+      "current_value": null,
+      "reason": "Drive #6 (Negaunee) ended in Punt after inferred down 1; logged 2 missing/unfilmed snap(s) to preserve down-distance integrity",
+      "options": [
+        "Confirm Missing Snaps",
+        "Change Outcome to Turnover",
+        "Fix Down"
+      ]
+    },
+    {
+      "review_id": "rev_004",
+      "priority": "high",
+      "t_sec": 693.25,
+      "drive_number": 7,
+      "play_id": null,
+      "field": "missing_clip",
+      "current_value": null,
+      "reason": "Short 2-play drive ended in Punt \u2014 preceding plays in drive likely unfilmed",
+      "options": [
+        "Confirm Missing Plays",
+        "Change to Turnover"
+      ]
+    },
+    {
+      "review_id": "rev_005",
+      "priority": "high",
+      "t_sec": 759.5,
+      "drive_number": 8,
+      "play_id": null,
+      "field": "missing_clip",
+      "current_value": null,
+      "reason": "Observed down jumped from expected 1 to 2 (1 play(s) unfilmed)",
+      "options": [
+        "Confirm Missing Clip",
+        "Fix Down"
+      ]
+    },
+    {
+      "review_id": "rev_006",
+      "priority": "high",
+      "t_sec": 963.62,
+      "drive_number": 9,
+      "play_id": null,
+      "field": "missing_clip",
+      "current_value": null,
+      "reason": "Observed down jumped from expected 1 to 3 (2 play(s) unfilmed)",
+      "options": [
+        "Confirm Missing Clip",
+        "Fix Down"
+      ]
+    },
+    {
+      "review_id": "rev_007",
+      "priority": "high",
+      "t_sec": 1084.38,
+      "drive_number": 10,
+      "play_id": null,
+      "field": "drive_down_drift",
+      "current_value": null,
+      "reason": "Drive #10 (Ogemaw Heights) ended in Punt after inferred down 2; logged 1 missing/unfilmed snap(s) to preserve down-distance integrity",
+      "options": [
+        "Confirm Missing Snaps",
+        "Change Outcome to Turnover",
+        "Fix Down"
+      ]
+    },
+    {
+      "review_id": "rev_008",
+      "priority": "high",
+      "t_sec": 1130.25,
+      "drive_number": 11,
+      "play_id": null,
+      "field": "drive_outcome",
+      "current_value": null,
+      "reason": "Short 2-play HUD-less drive (Negaunee) flipped possession with 0 visual turnover cues \u2014 marked Unverified Flip instead of fabricating a Turnover",
+      "options": [
+        "Confirm Turnover",
+        "Confirm Unfilmed Punt",
+        "Merge with Adjacent Drive"
+      ]
+    },
+    {
+      "review_id": "rev_009",
+      "priority": "high",
+      "t_sec": 1186.5,
+      "drive_number": 12,
+      "play_id": null,
+      "field": "fourth_down_drive_split",
+      "current_value": null,
+      "reason": "Drive #12 (Ogemaw Heights) failed to convert on 4th down (gain=5); ended drive as 'Turnover on Downs' instead of wrapping to 1st & 10 (check for unfilmed punt/turnover or missed possession flip)",
+      "options": [
+        "Confirm Turnover on Downs",
+        "Confirm Unfilmed Punt",
+        "Override as 4th-Down Conversion"
+      ]
+    },
+    {
+      "review_id": "rev_010",
+      "priority": "high",
+      "t_sec": 1381.38,
+      "drive_number": 14,
+      "play_id": null,
+      "field": "drive_down_drift",
+      "current_value": null,
+      "reason": "Drive #14 (Negaunee) ended in Punt after inferred down 1; logged 2 missing/unfilmed snap(s) to preserve down-distance integrity",
+      "options": [
+        "Confirm Missing Snaps",
+        "Change Outcome to Turnover",
+        "Fix Down"
+      ]
+    },
+    {
+      "review_id": "rev_011",
+      "priority": "high",
+      "t_sec": 1566.5,
+      "drive_number": 16,
+      "play_id": null,
+      "field": "fourth_down_drive_split",
+      "current_value": null,
+      "reason": "Drive #16 (Negaunee) failed to convert on 4th down (gain=-2); ended drive as 'Turnover on Downs' instead of wrapping to 1st & 10 (check for unfilmed punt/turnover or missed possession flip)",
+      "options": [
+        "Confirm Turnover on Downs",
+        "Confirm Unfilmed Punt",
+        "Override as 4th-Down Conversion"
+      ]
+    },
+    {
+      "review_id": "rev_012",
+      "priority": "high",
+      "t_sec": 1655.62,
+      "drive_number": 17,
+      "play_id": null,
+      "field": "td_promoted_by_final_score",
+      "current_value": null,
+      "reason": "Promoted Negaunee Drive #17 (walk-off End of Game TD, no PAT) to Touchdown (+6) to reconcile verified final score (12-15)",
+      "options": [
+        "Confirm Touchdown",
+        "Keep Non-Scoring"
+      ]
+    },
+    {
+      "review_id": "rev_013",
+      "priority": "high",
+      "t_sec": 388.25,
+      "drive_number": 2,
+      "play_id": null,
+      "field": "pat_result",
+      "current_value": null,
+      "reason": "Adjusted Negaunee TD try from +7 to +6 to match verified final score (12-15)",
+      "options": [
+        "Confirm Missed PAT (+6)",
+        "Confirm Good PAT (+7)",
+        "Confirm 2-Pt (+8)"
+      ]
+    },
+    {
+      "review_id": "rev_014",
+      "priority": "high",
+      "t_sec": 624.88,
+      "drive_number": 5,
+      "play_id": null,
+      "field": "pat_result",
+      "current_value": null,
+      "reason": "Adjusted Ogemaw Heights TD try from +7 to +8 to match verified final score (12-15)",
+      "options": [
+        "Confirm Good PAT (+7)",
+        "Confirm 2-Pt (+8)"
+      ]
+    },
+    {
+      "review_id": "rev_015",
+      "priority": "high",
+      "t_sec": 171.5,
+      "drive_number": 2,
+      "play_id": 7,
+      "field": "yards_gained",
+      "current_value": 8,
+      "reason": "Model estimated 8 yds, but consecutive ball spots imply 0 yds",
+      "options": [
+        "Use 0 yds (ball-spot math)",
+        "Keep 8 yds (model)"
+      ]
+    },
+    {
+      "review_id": "rev_016",
+      "priority": "high",
+      "t_sec": 402.25,
+      "drive_number": 3,
+      "play_id": 25,
+      "field": "yards_gained",
+      "current_value": 27,
+      "reason": "Model estimated 27 yds, but consecutive ball spots imply 23 yds",
+      "options": [
+        "Use 23 yds (ball-spot math)",
+        "Keep 27 yds (model)"
+      ]
+    },
+    {
+      "review_id": "rev_017",
+      "priority": "high",
+      "t_sec": 516.62,
+      "drive_number": 4,
+      "play_id": 33,
+      "field": "yards_gained",
+      "current_value": 5,
+      "reason": "Model estimated 5 yds, but consecutive ball spots imply 13 yds",
+      "options": [
+        "Use 13 yds (ball-spot math)",
+        "Keep 5 yds (model)"
+      ]
+    },
+    {
+      "review_id": "rev_018",
+      "priority": "high",
+      "t_sec": 570.38,
+      "drive_number": 5,
+      "play_id": 37,
+      "field": "yards_gained",
+      "current_value": -4,
+      "reason": "Model estimated -4 yds, but consecutive ball spots imply 4 yds",
+      "options": [
+        "Use 4 yds (ball-spot math)",
+        "Keep -4 yds (model)"
+      ]
+    },
+    {
+      "review_id": "rev_019",
+      "priority": "high",
+      "t_sec": 730.38,
+      "drive_number": 8,
+      "play_id": 47,
+      "field": "yards_gained",
+      "current_value": -3,
+      "reason": "Model estimated -3 yds, but consecutive ball spots imply -10 yds",
+      "options": [
+        "Use -10 yds (ball-spot math)",
+        "Keep -3 yds (model)"
+      ]
+    },
+    {
+      "review_id": "rev_020",
+      "priority": "high",
+      "t_sec": 847.75,
+      "drive_number": 9,
+      "play_id": 56,
+      "field": "yards_gained",
+      "current_value": -2,
+      "reason": "Model estimated -2 yds, but consecutive ball spots imply -6 yds",
+      "options": [
+        "Use -6 yds (ball-spot math)",
+        "Keep -2 yds (model)"
+      ]
+    },
+    {
+      "review_id": "rev_021",
+      "priority": "high",
+      "t_sec": 1066.5,
+      "drive_number": 10,
+      "play_id": 73,
+      "field": "yards_gained",
+      "current_value": 12,
+      "reason": "Model estimated 12 yds, but consecutive ball spots imply 17 yds",
+      "options": [
+        "Use 17 yds (ball-spot math)",
+        "Keep 12 yds (model)"
+      ]
+    },
+    {
+      "review_id": "rev_022",
+      "priority": "high",
+      "t_sec": 1100.12,
+      "drive_number": 11,
+      "play_id": 75,
+      "field": "yards_gained",
+      "current_value": 5,
+      "reason": "Model estimated 5 yds, but consecutive ball spots imply -2 yds",
+      "options": [
+        "Use -2 yds (ball-spot math)",
+        "Keep 5 yds (model)"
+      ]
+    },
+    {
+      "review_id": "rev_023",
+      "priority": "high",
+      "t_sec": 1236.62,
+      "drive_number": 13,
+      "play_id": 85,
+      "field": "yards_gained",
+      "current_value": 34,
+      "reason": "Model estimated 34 yds, but consecutive ball spots imply 5 yds",
+      "options": [
+        "Use 5 yds (ball-spot math)",
+        "Keep 34 yds (model)"
+      ]
+    },
+    {
+      "review_id": "rev_024",
+      "priority": "high",
+      "t_sec": 1356.62,
+      "drive_number": 14,
+      "play_id": 95,
+      "field": "yards_gained",
+      "current_value": 8,
+      "reason": "Model estimated 8 yds, but consecutive ball spots imply 14 yds",
+      "options": [
+        "Use 14 yds (ball-spot math)",
+        "Keep 8 yds (model)"
+      ]
+    },
+    {
+      "review_id": "rev_025",
+      "priority": "high",
+      "t_sec": 1589.62,
+      "drive_number": 17,
+      "play_id": 109,
+      "field": "yards_gained",
+      "current_value": 6,
+      "reason": "Model estimated 6 yds, but consecutive ball spots imply 0 yds",
+      "options": [
+        "Use 0 yds (ball-spot math)",
+        "Keep 6 yds (model)"
+      ]
+    }
+  ]
+}
