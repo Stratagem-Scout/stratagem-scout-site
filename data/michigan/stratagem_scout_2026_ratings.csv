@@ -1,499 +1,598 @@
 rank,team,conference,record,power_index,raw_rating,sos_index
-1,Novi Detroit Catholic Central,Catholic League - Central,'13-1,97.8,47.76,79.5
-2,East Kentwood,Ottawa - Kent Conference - Red,'12-1,91.7,41.7,72.8
-3,Clarkston,Oakland Activities Association - Red,'10-2,91.0,41.03,76.9
-4,Harper Woods,Oakland Activities Association - Blue,'12-2,89.9,39.94,70.4
-5,Orchard Lake St. Mary's,Catholic League - Central,'11-3,89.7,39.73,74.8
-6,Romeo,Macomb Area Conference - Red,'13-1,89.7,39.67,73.5
-7,Saline,Southeastern Conference - Red,'10-1,88.7,38.7,62.3
-8,Detroit Cass Tech,Detroit Public School League - 1,'12-1,88.1,38.15,63.9
-9,Grosse Pointe South,Macomb Area Conference - Red,'11-2,87.6,37.61,64.1
-10,Oxford,Oakland Activities Association - Red,'8-3,87.0,36.99,76.7
-11,DeWitt,Capital Area Activities Conference - Blue,'10-3,86.8,36.83,66.0
-12,Rochester Hills Stoney Creek,Oakland Activities Association - White,'9-3,85.9,35.94,67.1
-13,Grand Blanc,Saginaw Valley League - South,'10-1,85.7,35.73,67.0
-14,Chelsea,Southeastern Conference - White,'12-1,84.7,34.71,62.1
-15,South Lyon,Lakes Valley Conference,'9-3,84.4,34.37,66.3
-16,Howell,Kensington Lakes Activities Association - Gold,'9-1,84.0,33.95,66.9
-17,Grand Rapids Kenowa Hills,River Cities Alliance,'12-2,83.0,32.98,63.0
-18,Muskegon Mona Shores,Ottawa - Kent Conference - Green,'12-2,82.8,32.76,69.6
-19,Goodrich,Flint Metro League - Stars,'11-1,82.0,31.96,56.5
-20,Grand Ledge,Capital Area Activities Conference - Blue,'10-1,81.2,31.23,62.0
-21,Portage Central,Southwestern Michigan Athletic Conf. - A,'10-2,81.0,31.03,62.1
-22,Zeeland West,Ottawa - Kent Conference - Gold,'11-3,81.0,31.02,64.5
-23,Rockford,Ottawa - Kent Conference - Red,'5-5,81.0,30.98,73.6
-24,Hartland,Kensington Lakes Activities Association - Gold,'7-3,80.9,30.93,66.5
-25,Byron Center,Ottawa - Kent Conference - Green,'9-3,80.6,30.64,69.0
-26,Davison,Saginaw Valley League - South,'7-3,80.2,30.25,66.7
-27,Mason,Capital Area Activities Conference - Red,'10-2,80.0,30.02,64.0
-28,Northville,Kensington Lakes Activities Association - Black,'9-3,79.9,29.93,70.6
-29,Ithaca,Tri - Valley Conference - Blue,'13-1,79.8,29.8,53.2
-30,Milford,Lakes Valley Conference,'11-2,78.6,28.6,65.1
-31,Dearborn Divine Child,Catholic League - AA,'13-1,78.6,28.55,66.4
-32,Hudsonville,Ottawa - Kent Conference - Red,'6-4,78.5,28.47,72.1
-33,Detroit Martin Luther King,Detroit Public School League - 1,'7-4,77.8,27.79,65.8
-34,Caledonia,Ottawa - Kent Conference - Red,'9-2,77.6,27.6,70.2
-35,Grand Rapids South Christian,Ottawa - Kent Conference - Gold,'11-2,77.6,27.55,64.3
-36,Brighton,Kensington Lakes Activities Association - Gold,'5-5,77.5,27.49,68.6
-37,Belleville,Kensington Lakes Activities Association - Black,'6-4,77.4,27.4,68.4
-38,Frankenmuth,Tri - Valley Conference - Red,'12-2,77.1,27.06,56.0
-39,St. Joseph,Southwestern Michigan Athletic Conf. - B,'8-3,77.0,26.97,61.4
-40,Walled Lake Western,Lakes Valley Conference,'7-3,76.2,26.25,62.3
-41,Edwardsburg,Wolverine B Conference,'10-1,76.0,26.03,58.5
-42,Macomb Dakota,Macomb Area Conference - Red,'5-5,75.0,24.99,72.8
-43,Lake Orion,Oakland Activities Association - Red,'4-6,74.8,24.8,73.6
-44,Gibraltar Carlson,Downriver League,'10-1,74.8,24.8,57.5
-45,Midland Dow,Saginaw Valley League - North,'8-3,74.8,24.79,64.2
-46,Mt. Pleasant,Saginaw Valley League - North,'10-2,74.4,24.4,62.3
-47,Dearborn Fordson,Kensington Lakes Activities Association - Black,'8-3,74.1,24.1,66.7
-48,Birmingham Brother Rice,Catholic League - Central,'9-3,73.9,23.87,71.1
-49,Woodhaven,Downriver League,'7-3,73.9,23.86,58.9
-50,Ferndale,Oakland Activities Association - Gold,'7-3,73.6,23.55,54.2
-51,South Lyon East,Lakes Valley Conference,'8-3,73.2,23.16,66.5
-52,Middleville,Ottawa - Kent Conference - Black,'8-4,73.1,23.15,61.3
-53,Paw Paw,Wolverine B Conference,'8-2,73.1,23.09,56.8
-54,Rochester Adams,Oakland Activities Association - Red,'7-4,72.9,22.89,75.6
-55,Jackson Lumen Christi,Catholic League - AA,'12-2,72.7,22.74,62.8
-56,Grand Rapids West Catholic,Ottawa - Kent Conference - White,'12-2,72.6,22.65,63.4
-57,Hudson,Lenawee County Athletic Association,'12-2,72.5,22.53,52.1
-58,Beal City,Highland Conference,'14-0,72.1,22.13,48.0
-59,Lowell,River Cities Alliance,'6-4,72.1,22.06,61.0
-60,Portland,Capital Area Activities Conference - White,'11-1,72.0,21.98,59.7
-61,Clinton,Lenawee County Athletic Association,'9-2,71.4,21.35,51.5
-62,Coopersville,River Cities Alliance,'9-2,71.3,21.33,62.8
-63,Menominee,Western Peninsula Athletic Conference - Copper,'11-2,71.0,21.04,55.1
-64,Grandville,Ottawa - Kent Conference - Red,'5-6,70.3,20.31,75.4
-65,Port Huron,Macomb Area Conference - Blue,'10-1,70.3,20.25,51.9
-66,Birmingham Detroit Country Day,Catholic League - AA,'9-4,70.1,20.14,58.6
-67,Pewamo-Westphalia,Central Michigan Athletic Conference,'10-1,70.1,20.14,49.4
-68,Rochester,Oakland Activities Association - White,'7-4,69.6,19.63,67.6
-69,Ecorse,Charter School Conference - Gold,'9-2,69.5,19.53,51.8
-70,West Branch Ogemaw Heights,Jack Pine Conference - I,'10-3,69.1,19.08,52.6
-71,New Baltimore Anchor Bay,Macomb Area Conference - White,'5-5,68.9,18.87,63.5
-72,Birmingham Groves,Oakland Activities Association - Blue,'5-5,68.8,18.83,66.7
-73,St. Johns,Capital Area Activities Conference - Red,'8-3,68.8,18.8,53.3
-74,Holland West Ottawa,Ottawa - Kent Conference - Red,'2-7,68.6,18.64,71.0
-75,Adrian,Southeastern Conference - White,'9-2,68.6,18.62,53.9
-76,Kingsley,Northern Shores Conference,'12-1,68.5,18.49,48.9
-77,North Farmington,Lakes Valley Conference,'7-4,68.4,18.42,62.9
-78,Temperance Bedford,Southeastern Conference - Red,'8-3,68.0,18.04,63.2
-79,Linden,Flint Metro League - Stripes,'6-4,67.9,17.91,59.1
-80,Muskegon,Ottawa - Kent Conference - Green,'4-6,67.6,17.57,69.8
-81,Sanford Meridian,Jack Pine Conference - II,'11-1,67.5,17.55,47.8
-82,Fenton,Flint Metro League - Stripes,'8-3,67.4,17.36,61.9
-83,Trenton,Downriver League,'5-5,67.3,17.26,62.2
-84,Ottawa Lake Whiteford,Great Lakes Football Conference,'11-3,67.2,17.24,55.0
-85,St. Clair Shores Lakeview,Macomb Area Conference - White,'8-3,67.0,17.02,61.4
-86,Vicksburg,Wolverine B Conference,'7-3,67.0,17.0,56.6
-87,Utica,Macomb Area Conference - White,'6-4,66.9,16.93,58.6
-88,Redford Thurston,Western Wayne Athletic Conference,'9-2,66.9,16.91,48.6
-89,Hastings,Interstate Eight Athletic Conference,'7-3,66.9,16.91,58.1
-90,Traverse City West,Saginaw Valley League - North,'6-4,66.8,16.79,67.2
-91,Marshall,Interstate Eight Athletic Conference,'8-2,66.5,16.54,54.8
-92,Hudsonville Unity Christian,Ottawa - Kent Conference - Gold,'7-5,66.5,16.48,61.6
-93,Almont,Blue Water Area Conference,'13-1,66.5,16.46,54.1
-94,Grand Rapids Forest Hills Eastern,Ottawa - Kent Conference - White,'9-2,66.5,16.46,55.9
-95,St. Clair,Macomb Area Conference - Silver,'8-3,66.5,16.46,43.1
-96,Dearborn,Kensington Lakes Activities Association - Gold,'5-5,66.4,16.44,66.5
-97,Saginaw Swan Valley,Tri - Valley Conference - Red,'10-2,66.4,16.44,53.3
-98,East Grand Rapids,Ottawa - Kent Conference - Black,'6-4,66.4,16.37,61.5
-99,Detroit Edison,Charter School Conference - Gold,'10-2,66.3,16.33,56.3
-100,Hopkins,Ottawa - Kent Conference - Silver,'9-2,66.2,16.24,50.3
-101,Saginaw Heritage,Saginaw Valley League - South,'6-4,66.0,15.97,64.8
-102,Monroe St. Mary Catholic,Huron League,'9-2,65.9,15.95,52.8
-103,Cadillac,Big North Conference,'8-3,65.8,15.81,53.2
-104,Allen Park,Downriver League,'7-3,65.7,15.74,56.7
-105,Lake Odessa Lakewood,Capital Area Activities Conference - White,'8-2,65.6,15.63,51.9
-106,Macomb Lutheran North,Blue Water Area Conference,'10-2,65.6,15.58,55.4
-107,Livonia Franklin,Lakes Valley Conference,'9-3,65.5,15.5,59.7
-108,Traverse City Central,Saginaw Valley League - North,'4-6,65.5,15.49,64.8
-109,Mt. Clemens Chippewa Valley,Macomb Area Conference - Red,'4-5,65.5,15.46,67.8
-110,Millington,Big Thumb Conference - White,'10-1,65.3,15.26,47.1
-111,Petoskey,Big North Conference,'6-4,65.2,15.2,52.7
-112,Farmington,Lakes Valley Conference,'4-5,65.0,15.05,62.1
-113,Roseville,Macomb Area Conference - White,'4-6,64.8,14.81,67.0
-114,Warren De La Salle,Catholic League - Central,'7-5,64.8,14.75,68.8
-115,Kalamazoo Hackett,Southwestern Athletic Conference - A,'9-1,64.7,14.71,42.2
-116,Birmingham Seaholm,Oakland Activities Association - Blue,'5-5,64.7,14.7,64.4
-117,Olivet,Capital Area Activities Conference - White,'7-4,64.7,14.68,52.0
-118,Kingsford,Western Peninsula Athletic Conference - Copper,'10-1,64.6,14.63,52.7
-119,Grand Rapids Catholic Central,Ottawa - Kent Conference - Black,'8-3,64.5,14.53,58.7
-120,Cedar Springs,River Cities Alliance,'4-5,64.5,14.49,60.7
-121,Romulus Summit,Charter School Conference - Gold,'8-4,64.2,14.23,53.6
-122,Portage Northern,Southwestern Michigan Athletic Conf. - A,'5-6,63.8,13.77,65.9
-123,Macomb L'Anse Creuse North,Macomb Area Conference - Blue,'6-4,63.7,13.69,49.5
-124,Berrien Springs,Lakeland Athletic Conference,'10-2,63.6,13.63,52.7
-125,Elkton-Pigeon-Bay Port,Big Thumb Conference - White,'8-3,63.6,13.62,51.3
-126,Detroit Denby,Detroit Public School League - 2,'7-4,63.6,13.61,42.4
-127,Marquette,Big North Conference,'6-4,63.6,13.57,55.3
-128,Monroe Jefferson,Huron League,'11-2,63.3,13.32,55.5
-129,Marine City,Macomb Area Conference - Silver,'11-1,63.3,13.28,46.2
-130,Troy Athens,Oakland Activities Association - White,'4-5,63.2,13.23,62.8
-131,Ann Arbor Gabriel Richard,Catholic League - AA,'5-5,63.1,13.12,51.4
-132,Clarkston Everest,Catholic League - Intersectional 1,'10-2,63.1,13.06,40.5
-133,Stevensville Lakeshore,Southwestern Michigan Athletic Conf. - B,'9-2,62.7,12.68,58.1
-134,Negaunee,Western Peninsula Athletic Conference - Copper,'7-5,62.6,12.61,54.9
-135,New Lothrop,Mid - Michigan Activities Conference,'11-2,62.5,12.47,42.8
-136,Battle Creek Harper Creek,Interstate Eight Athletic Conference,'6-4,62.2,12.2,55.8
-137,Grand Rapids Christian,Ottawa - Kent Conference - White,'4-6,62.2,12.16,65.7
-138,Ishpeming,Independent,'8-3,62.1,12.14,51.8
-139,Napoleon,Cascades Conference - South,'9-2,62.0,12.03,44.1
-140,Niles,Wolverine B Conference,'4-6,61.8,11.8,61.6
-141,Lansing Sexton,Capital Area Activities Conference - White,'6-4,61.8,11.79,51.8
-142,Constantine,Southwestern Athletic Conference - A,'9-2,61.7,11.74,42.4
-143,Madison Heights Madison,Macomb Area Conference - Bronze,'10-3,61.7,11.73,44.2
-144,Riverview,Huron League,'6-3,61.7,11.67,51.9
-145,Spring Lake,Ottawa - Kent Conference - White,'5-5,61.6,11.65,62.3
-146,Detroit Central,Detroit Public School League - 2,'8-2,61.6,11.56,41.8
-147,Livonia Churchill,Lakes Valley Conference,'5-5,61.4,11.44,62.8
-148,Oak Park,Oakland Activities Association - Blue,'3-6,61.2,11.21,62.7
-149,Midland,Saginaw Valley League - North,'4-6,61.1,11.12,65.0
-150,Haslett,Capital Area Activities Conference - Red,'3-6,60.5,10.52,60.3
-151,Utica Eisenhower,Macomb Area Conference - Red,'2-7,60.5,10.46,68.6
-152,Bay City Western,Saginaw Valley League - North,'3-6,60.4,10.35,60.3
-153,Madison Heights Lamphere,Macomb Area Conference - Gold,'5-5,60.2,10.16,52.8
-154,Remus Chippewa Hills,Central State Activities Association - Gold,'8-3,60.2,10.15,46.5
-155,Flint Powers,Independent,'7-3,60.0,10.04,44.2
-156,Big Rapids,Central State Activities Association - Gold,'5-5,60.0,9.97,58.0
-157,Buchanan,Lakeland Athletic Conference,'7-3,59.9,9.93,44.8
-158,Holly,Flint Metro League - Stripes,'7-3,59.9,9.92,52.0
-159,Muskegon Orchard View,West Michigan Conference - Lakes,'7-3,59.9,9.88,46.9
-160,McBain,Highland Conference,'7-3,59.8,9.84,46.1
-161,Sterling Heights Stevenson,Macomb Area Conference - Red,'1-8,59.8,9.81,72.1
-162,Monroe,Southeastern Conference - Red,'4-5,59.8,9.81,59.0
-163,Ravenna,West Michigan Conference - Rivers,'10-3,59.8,9.81,52.3
-164,Charlevoix,Northern Shores Conference,'8-3,59.7,9.73,45.8
-165,Montrose,Mid - Michigan Activities Conference,'8-3,59.5,9.45,47.6
-166,Flushing,Flint Metro League - Stripes,'5-5,59.4,9.45,57.4
-167,Cassopolis,Southwestern Athletic Conference - B,'8-2,59.4,9.44,35.2
-168,Burton Bendle,Genesee Area Conference,'9-1,59.4,9.39,25.7
-169,Ubly,Big Thumb Conference - Black,'8-4,59.3,9.3,49.8
-170,Ida,Lenawee County Athletic Association,'8-3,59.2,9.25,50.1
-171,Detroit East English Village,Detroit Public School League - 1,'7-3,59.1,9.14,41.8
-172,Bloomfield Hills,Oakland Activities Association - White,'5-5,59.0,9.03,61.7
-173,East Lansing,Capital Area Activities Conference - Blue,'4-6,58.8,8.82,64.0
-174,Fruitport,Ottawa - Kent Conference - Silver,'7-3,58.8,8.79,45.2
-175,River Rouge,Independent,'0-9,58.5,8.46,73.8
-176,Hamilton,Ottawa - Kent Conference - White,'3-6,58.3,8.34,63.0
-177,Plymouth,Kensington Lakes Activities Association - Black,'4-6,58.2,8.22,65.3
-178,Warren Michigan Collegiate,Charter School Conference - Gold,'5-5,58.1,8.07,51.5
-179,Warren Fitzgerald,Macomb Area Conference - Gold,'6-4,58.1,8.06,47.4
-180,Zeeland East,Ottawa - Kent Conference - Gold,'5-5,58.0,7.96,58.7
-181,Imlay City,Blue Water Area Conference,'8-3,57.9,7.92,53.8
-182,Grand Rapids Forest Hills Northern,Ottawa - Kent Conference - Green,'4-5,57.8,7.79,61.8
-183,Fowler,Central Michigan Athletic Conference,'7-4,57.8,7.78,46.9
-184,Detroit Cody,Detroit Public School League - 2,'8-2,57.8,7.77,38.4
-185,Grand Haven,Ottawa - Kent Conference - Red,'4-5,57.7,7.72,71.1
-186,Canton,Kensington Lakes Activities Association - Black,'3-6,57.7,7.69,60.3
-187,Armada,Blue Water Area Conference,'6-5,57.5,7.46,59.6
-188,North Branch,Blue Water Area Conference,'4-5,57.2,7.22,54.5
-189,Muskegon Reeths-Puffer,Ottawa - Kent Conference - Green,'4-5,57.2,7.18,58.0
-190,North Muskegon,West Michigan Conference - Rivers,'10-2,57.0,7.02,49.4
-191,Manchester,Cascades Conference - North,'7-3,56.9,6.89,38.7
-192,Belding,Ottawa - Kent Conference - Silver,'9-3,56.9,6.89,49.8
-193,New Boston Huron,Huron League,'6-4,56.8,6.8,55.2
-194,Grosse Pointe North,Macomb Area Conference - Gold,'6-4,56.7,6.69,49.8
-195,Dearborn Heights Crestwood,Kensington Lakes Activities Association - Gold,'5-5,56.6,6.63,63.8
-196,Decatur,Southwestern Athletic Conference - B,'10-1,56.6,6.57,38.9
-197,Byron,Independent,'5-4,56.6,6.55,53.6
-198,Bay City Glenn,Tri - Valley Conference - Red,'4-5,56.5,6.55,51.2
-199,Fremont,West Michigan Conference - Lakes,'7-2,56.5,6.53,43.2
-200,Tecumseh,Southeastern Conference - White,'6-4,56.5,6.45,55.5
-201,Traverse City St. Francis,Independent,'7-4,56.4,6.43,55.6
-202,Grand Rapids Forest Hills Central,Ottawa - Kent Conference - Gold,'3-6,56.4,6.42,63.0
-203,Adrian Madison,Lenawee County Athletic Association,'6-4,56.4,6.41,49.2
-204,Ann Arbor Pioneer,Southeastern Conference - Red,'3-6,56.3,6.26,56.8
-205,Bronson,Big 8 Conference,'7-3,56.1,6.14,40.6
-206,Springport,Big 8 Conference,'10-2,56.1,6.09,43.2
-207,Bloomfield Hills Cranbrook-Kingswood,Catholic League - Intersectional 1,'5-4,56.1,6.05,46.2
-208,Dexter,Southeastern Conference - Red,'4-6,55.7,5.69,66.0
-209,Lincoln Park,Downriver League,'3-6,55.7,5.67,62.2
-210,Okemos,Capital Area Activities Conference - Blue,'5-4,55.3,5.35,54.9
-211,Freeland,Tri - Valley Conference - Red,'4-5,55.3,5.32,54.0
-212,Detroit University of Detroit Jesuit,Catholic League - AA,'4-5,55.3,5.31,68.3
-213,Kent City,Central State Activities Association - Silver,'7-3,55.1,5.09,39.7
-214,Ludington,West Michigan Conference - Lakes,'8-3,55.0,5.05,53.5
-215,Unionville-Sebewaing,Big Thumb Conference - Black,'8-3,55.0,5.0,43.8
-216,Bark River-Harris,Western Peninsula Athletic Conference - Iron,'9-3,54.9,4.89,46.4
-217,West Bloomfield,Oakland Activities Association - Red,'2-7,54.8,4.78,67.1
-218,Battle Creek Central,Southwestern Michigan Athletic Conf. - B,'6-5,54.5,4.54,58.8
-219,Taylor,Downriver League,'3-6,54.5,4.48,59.9
-220,Reed City,Central State Activities Association - Gold,'6-4,54.4,4.35,48.1
-221,Royal Oak Shrine,Catholic League - Intersectional 2,'9-2,54.3,4.25,34.8
-222,Marysville,Macomb Area Conference - Gold,'6-5,54.0,3.98,52.2
-223,Calumet,Western Peninsula Athletic Conference - Copper,'6-4,53.9,3.9,50.2
-224,Detroit Mumford,Detroit Public School League - 1,'4-6,53.9,3.87,50.8
-225,Waterford Mott,Oakland Activities Association - Blue,'5-5,53.8,3.83,58.8
-226,Jenison,Ottawa - Kent Conference - Red,'2-7,53.7,3.69,70.7
-227,Richland Gull Lake,Independent,'0-4,53.6,3.64,55.6
-228,Flint Carman-Ainsworth,Saginaw Valley League - South,'4-4,53.4,3.37,54.7
-229,Maple City Glen Lake,Northern Michigan Football League,'8-3,53.3,3.32,37.5
-230,Holland Christian,Ottawa - Kent Conference - Black,'3-6,53.3,3.27,55.3
-231,Grand Rapids Northview,Ottawa - Kent Conference - Black,'2-7,53.2,3.24,60.4
-232,Kalamazoo Central,Southwestern Michigan Athletic Conf. - A,'3-6,53.2,3.16,56.2
-233,Flat Rock,Huron League,'3-7,53.0,2.97,54.9
-234,Wyoming Godwin Heights,Ottawa - Kent Conference - Silver,'7-3,52.9,2.93,46.6
-235,Durand,Mid - Michigan Activities Conference,'6-4,52.9,2.92,40.1
-236,Holt,Capital Area Activities Conference - Blue,'2-7,52.8,2.8,62.3
-237,Ortonville Brandon,Flint Metro League - Stars,'6-4,52.7,2.72,50.3
-238,Schoolcraft,Southwestern Athletic Conference - A,'8-3,52.5,2.51,44.1
-239,Charlotte,Capital Area Activities Conference - White,'5-4,52.4,2.42,52.7
-240,Midland Bullock Creek,Jack Pine Conference - I,'6-5,52.3,2.33,51.2
-241,Plymouth Salem,Kensington Lakes Activities Association - Black,'4-5,52.3,2.3,59.2
-242,Clare,Jack Pine Conference - I,'4-5,52.3,2.27,48.4
-243,Gladwin,Jack Pine Conference - I,'6-5,52.2,2.19,57.2
-244,Coldwater,Interstate Eight Athletic Conference,'6-4,52.2,2.15,54.3
-245,Parma Jackson County Western,Interstate Eight Athletic Conference,'2-7,52.0,2.03,57.4
-246,Parchment,Southwestern Athletic Conference - A,'5-4,52.0,1.98,44.3
-247,White Lake Lakeland,Lakes Valley Conference,'1-8,51.9,1.86,68.1
-248,Detroit Voyageur,Charter School Conference - Gold,'6-4,51.9,1.86,44.9
-249,Wyandotte,Downriver League,'2-7,51.5,1.53,61.1
-250,Manistee,West Michigan Conference - Rivers,'5-6,51.5,1.51,52.5
-251,Sparta,River Cities Alliance,'4-5,51.5,1.49,58.4
-252,Howard City Tri-County,Central State Activities Association - Gold,'5-5,51.5,1.47,49.9
-253,Williamston,Capital Area Activities Conference - Red,'5-5,51.4,1.39,57.5
-254,Livonia Stevenson,Lakes Valley Conference,'2-7,51.3,1.34,60.1
-255,Hanover-Horton,Cascades Conference - South,'7-3,51.3,1.27,48.6
-256,Wayland,Ottawa - Kent Conference - White,'2-7,51.2,1.15,60.2
-257,Iron Mountain,Western Peninsula Athletic Conference - Iron,'7-3,51.1,1.11,40.2
-258,East Jordan,Northern Michigan Football League,'8-3,51.0,1.03,40.2
-259,Westland Glenn,Kensington Lakes Activities Association - Gold,'2-7,51.0,1.01,62.6
-260,Algonac,Macomb Area Conference - Bronze,'6-4,50.8,0.81,44.1
-261,Quincy,Big 8 Conference,'5-4,50.6,0.64,36.3
-262,Shepherd,Jack Pine Conference - I,'7-3,50.6,0.57,48.9
-263,Harrison,Jack Pine Conference - II,'8-3,50.5,0.54,37.0
-264,Pontiac Notre Dame,Independent,'5-5,50.4,0.44,47.7
-265,Union City,Big 8 Conference,'8-3,50.3,0.26,37.7
-266,Three Rivers,Wolverine B Conference,'3-6,50.2,0.17,55.6
-267,Lake Fenton,Flint Metro League - Stars,'4-5,50.0,-0.02,54.8
-268,Brooklyn Columbia Central,Cascades Conference - South,'6-4,49.9,-0.06,41.9
-269,Harbor Springs,Northern Michigan Football League,'8-2,49.9,-0.06,35.1
-270,Saginaw Michigan Lutheran Seminary,Tri - Valley Conference - Blue,'7-4,49.8,-0.2,44.0
-271,Comstock Park,Ottawa - Kent Conference - Silver,'4-6,49.6,-0.42,49.7
-272,Romulus,Western Wayne Athletic Conference,'6-3,49.4,-0.58,38.0
-273,Lapeer,Saginaw Valley League - South,'2-7,49.3,-0.73,66.9
-274,Detroit Southeastern,Detroit Public School League - 1,'6-4,49.2,-0.75,48.5
-275,Southgate Anderson,Downriver League,'2-7,49.1,-0.85,59.2
-276,Lawton,Southwestern Athletic Conference - A,'5-5,49.1,-0.94,42.9
-277,Jackson,Southeastern Conference - White,'4-5,49.0,-1.04,55.3
-278,Saginaw Valley Lutheran,Tri - Valley Conference - Blue,'6-4,48.9,-1.06,45.6
-279,Center Line,Macomb Area Conference - Silver,'5-4,48.9,-1.06,42.6
-280,Manton,Highland Conference,'7-3,48.7,-1.25,38.1
-281,Alpena,Big North Conference,'2-7,48.7,-1.29,52.8
-282,Kalamazoo Loy Norrix,Southwestern Michigan Athletic Conf. - A,'5-4,48.2,-1.79,48.7
-283,Swartz Creek,Flint Metro League - Stripes,'3-6,48.1,-1.88,51.9
-284,Gaylord,Big North Conference,'4-5,48.0,-1.97,52.4
-285,Ypsilanti,Southeastern Conference - White,'3-6,48.0,-2.02,55.6
-286,Elk Rapids,Northern Shores Conference,'6-4,47.8,-2.16,43.3
-287,Saranac,Central Michigan Athletic Conference,'7-3,47.8,-2.2,32.3
-288,Redford Union,Western Wayne Athletic Conference,'5-5,47.8,-2.23,49.0
-289,Detroit Community,Charter School Conference - Silver,'7-2,47.6,-2.35,27.3
-290,Scottville Mason County Central,West Michigan Conference - Rivers,'5-5,47.6,-2.43,43.3
-291,Jonesville,Cascades Conference - South,'7-5,47.5,-2.54,44.4
-292,Mattawan,Southwestern Michigan Athletic Conf. - B,'3-6,47.2,-2.75,59.9
-293,Grosse Ile,Huron League,'3-6,47.2,-2.84,50.2
-294,Ishpeming Westwood,Western Peninsula Athletic Conference - Copper,'4-5,47.0,-3.01,48.2
-295,Whitehall,West Michigan Conference - Lakes,'2-7,46.9,-3.06,51.1
-296,Fowlerville,Capital Area Activities Conference - Red,'3-6,46.9,-3.08,54.1
-297,Whitmore Lake,Michigan Independent Athletic Conference,'6-4,46.9,-3.1,41.8
-298,Jackson Northwest,Interstate Eight Athletic Conference,'1-8,46.9,-3.15,55.5
-299,Shelby,West Michigan Conference - Rivers,'4-5,46.7,-3.26,38.5
-300,Clio,Flint Metro League - Stars,'4-5,46.4,-3.56,41.7
-301,Holland,Ottawa - Kent Conference - Silver,'4-5,46.2,-3.8,45.7
-302,Corunna,Flint Metro League - Stars,'4-6,46.1,-3.9,52.9
-303,Pinckney,Southeastern Conference - White,'2-7,46.0,-3.99,54.0
-304,Saginaw Nouvel,Tri - Valley Conference - Blue,'5-5,45.9,-4.1,45.8
-305,Port Huron Northern,Macomb Area Conference - White,'1-8,45.7,-4.34,68.2
-306,Ann Arbor Huron,Southeastern Conference - Red,'1-8,45.5,-4.49,65.9
-307,Lansing Waverly,Capital Area Activities Conference - Blue,'3-6,45.4,-4.56,59.5
-308,Cass City,Big Thumb Conference - White,'6-4,45.4,-4.63,49.8
-309,Alma,Tri - Valley Conference - Red,'2-7,45.3,-4.72,52.9
-310,Richmond,Blue Water Area Conference,'0-9,44.8,-5.21,55.6
-311,Dearborn Edsel Ford,Downriver League,'3-6,44.8,-5.21,59.4
-312,Ovid-Elsie,Mid - Michigan Activities Conference,'4-5,44.7,-5.33,45.5
-313,Vassar,Big Thumb Conference - Black,'5-5,44.5,-5.47,41.4
-314,Carleton Airport,Huron League,'2-7,44.4,-5.57,53.5
-315,Escanaba,Big North Conference,'4-5,44.4,-5.63,51.4
-316,Caro,Big Thumb Conference - White,'4-5,44.3,-5.67,47.1
-317,Plainwell,Wolverine B Conference,'2-7,44.3,-5.67,53.2
-318,Blissfield,Lenawee County Athletic Association,'4-5,44.3,-5.72,43.3
-319,Vermontville Maple Valley,Big 8 Conference,'5-5,44.3,-5.74,39.5
-320,Allen Park Cabrini,Catholic League - Intersectional 2,'5-5,44.1,-5.91,42.8
-321,Frankfort,Northern Michigan Football League,'5-5,44.1,-5.93,34.2
-322,Royal Oak,Oakland Activities Association - Gold,'5-4,44.0,-6.04,45.1
-323,Farwell,Jack Pine Conference - II,'5-4,43.9,-6.09,34.7
-324,Houghton,Western Peninsula Athletic Conference - Copper,'2-7,43.8,-6.15,51.6
-325,Muskegon Oakridge,West Michigan Conference - Lakes,'2-7,43.8,-6.19,51.3
-326,Hancock,Western Peninsula Athletic Conference - Iron,'4-5,43.5,-6.47,41.9
-327,Troy,Oakland Activities Association - White,'1-8,43.4,-6.57,59.3
-328,Birch Run,Mid - Michigan Activities Conference,'4-5,43.4,-6.62,46.2
-329,Utica Ford,Macomb Area Conference - Blue,'3-6,43.3,-6.75,41.7
-330,Michigan Center,Cascades Conference - North,'4-5,42.6,-7.4,44.4
-331,Mt. Pleasant Sacred Heart,Independent,'6-4,42.5,-7.47,42.0
-332,New Haven,Macomb Area Conference - Bronze,'6-4,42.4,-7.61,34.9
-333,Chesaning,Mid - Michigan Activities Conference,'4-5,42.3,-7.66,41.3
-334,Montague,West Michigan Conference - Lakes,'2-7,42.3,-7.73,52.0
-335,Sturgis,Wolverine B Conference,'3-6,42.2,-7.78,55.6
-336,Grant,Central State Activities Association - Gold,'3-6,42.1,-7.87,45.1
-337,Otsego,Wolverine B Conference,'3-6,42.0,-8.01,56.9
-338,Boyne City,Northern Shores Conference,'4-5,42.0,-8.02,45.1
-339,Clawson,Macomb Area Conference - Bronze,'6-4,41.9,-8.07,42.5
-340,Wayne Memorial,Kensington Lakes Activities Association - Gold,'0-9,41.9,-8.09,62.7
-341,Garden City,Western Wayne Athletic Conference,'4-5,41.9,-8.11,46.0
-342,Dowagiac,Lakeland Athletic Conference,'3-6,41.8,-8.24,45.4
-343,Yale,Blue Water Area Conference,'1-8,41.5,-8.53,55.4
-344,Essexville Garber,Tri - Valley Conference - Red,'3-6,41.2,-8.76,47.4
-345,Dearborn Heights Robichaud,Western Wayne Athletic Conference,'5-5,41.2,-8.81,37.2
-346,Southfield,Oakland Activities Association - Blue,'1-8,41.2,-8.84,62.9
-347,Sandusky,Big Thumb Conference - White,'3-6,41.1,-8.87,43.3
-348,Croswell-Lexington,Blue Water Area Conference,'2-7,41.0,-8.97,56.0
-349,Leslie,Cascades Conference - North,'4-6,41.0,-9.04,46.8
-350,Lansing Catholic,Capital Area Activities Conference - White,'2-7,40.9,-9.08,56.7
-351,Galesburg-Augusta,Southwestern Athletic Conference - B,'7-3,40.6,-9.4,34.5
-352,Novi,Kensington Lakes Activities Association - Black,'1-8,40.4,-9.55,65.3
-353,Bay City Central,Saginaw Valley League - North,'2-7,40.3,-9.72,58.4
-354,Mt. Clemens L'Anse Creuse,Macomb Area Conference - Blue,'4-5,40.2,-9.75,50.8
-355,Ann Arbor Skyline,Southeastern Conference - Red,'1-8,39.8,-10.23,55.4
-356,Flint New Standard,Genesee Area Conference,'5-5,39.7,-10.34,37.7
-357,Vestaburg,Independent,'6-4,39.5,-10.5,30.2
-358,Detroit Lincoln-King,Independent,'4-5,39.2,-10.81,35.3
-359,Walled Lake Northern,Lakes Valley Conference,'1-8,39.0,-10.95,58.5
-360,Saugatuck,Southwestern Athletic Conference - B,'6-4,39.0,-11.04,37.4
-361,Saginaw,Saginaw Valley League - South,'0-9,38.7,-11.34,63.3
-362,Grand Rapids Union,Ottawa - Kent Conference - Green,'1-8,38.6,-11.44,59.8
-363,Sand Creek,Great Lakes Football Conference,'5-5,38.4,-11.61,44.6
-364,Wyoming Kelloggsville,Ottawa - Kent Conference - Silver,'3-6,38.2,-11.78,46.0
-365,Owosso,Flint Metro League - Stars,'3-6,38.1,-11.91,52.7
-366,South Haven,Southwestern Athletic Conference - A,'3-6,38.1,-11.95,45.4
-367,Mt. Clemens Clintondale,Macomb Area Conference - Silver,'3-7,38.0,-12.01,48.2
-368,Berkley,Oakland Activities Association - Gold,'3-6,37.9,-12.12,51.2
-369,Madison Heights Bishop Foley,Catholic League - Intersectional 2,'5-4,37.8,-12.21,30.9
-370,Battle Creek Lakeview,Southwestern Michigan Athletic Conf. - A,'1-8,37.7,-12.25,61.6
-371,Lakeview,Central State Activities Association - Silver,'5-5,37.7,-12.25,38.6
-372,Oscoda,Northern Michigan Football League,'6-4,37.6,-12.36,36.2
-373,Fraser,Macomb Area Conference - Blue,'1-8,37.4,-12.62,54.1
-374,Auburn Hills Avondale,Oakland Activities Association - Gold,'3-6,37.3,-12.72,45.4
-375,Allendale,River Cities Alliance,'0-9,37.2,-12.81,60.6
-376,Eaton Rapids,Capital Area Activities Conference - White,'2-7,37.0,-13.0,54.1
-377,Greenville,River Cities Alliance,'2-7,36.7,-13.31,63.2
-378,Detroit Communications/Media Arts,Detroit Public School League - 2,'5-5,36.4,-13.57,40.9
-379,Detroit Renaissance,Detroit Public School League - 1,'2-7,36.3,-13.69,54.8
-380,Lansing Eastern,Capital Area Activities Conference - Red,'1-8,36.2,-13.85,52.7
-381,Warren Cousino,Macomb Area Conference - Blue,'2-7,35.9,-14.08,52.0
-382,Southfield Bradford,Charter School Conference - Silver,'7-4,35.9,-14.1,30.7
-383,Detroit Henry Ford,Detroit Public School League - 1,'3-6,35.5,-14.51,44.9
-384,Centreville,Southwestern Athletic Conference - B,'2-7,35.5,-14.54,41.7
-385,Gladstone,Western Peninsula Athletic Conference - Copper,'1-8,35.3,-14.66,50.8
-386,Dundee,Lenawee County Athletic Association,'2-7,35.3,-14.71,53.5
-387,Ionia,Capital Area Activities Conference - White,'0-9,35.2,-14.8,57.7
-388,Lansing Everett,Capital Area Activities Conference - Blue,'0-9,35.2,-14.83,63.2
-389,Ypsilanti Lincoln,Southeastern Conference - White,'0-9,35.0,-14.98,59.2
-390,Hemlock,Tri - Valley Conference - Blue,'3-6,35.0,-15.03,39.3
-391,Coloma,Southwestern Athletic Conference - A,'3-6,34.7,-15.31,42.9
-392,Westland Lutheran,Michigan Independent Athletic Conference,'6-3,34.7,-15.35,30.4
-393,Warren Lincoln,Macomb Area Conference - Bronze,'2-7,34.6,-15.41,45.0
-394,Harper Woods Chandler Park,Charter School Conference - Gold,'3-5,33.8,-16.25,47.7
-395,Laingsburg,Central Michigan Athletic Conference,'3-5,33.7,-16.28,31.4
-396,Battle Creek Pennfield,Interstate Eight Athletic Conference,'1-8,33.7,-16.3,52.5
-397,Otisville LakeVille,Mid - Michigan Activities Conference,'2-7,33.7,-16.32,40.2
-398,Grass Lake,Cascades Conference - North,'2-7,33.4,-16.62,45.9
-399,Rochester Hills Lutheran Northwest,Michigan Independent Athletic Conference,'3-6,33.4,-16.63,36.3
-400,Waterford Kettering,Oakland Activities Association - Gold,'2-7,33.3,-16.75,43.8
-401,Reading,Big 8 Conference,'4-5,32.9,-17.1,33.5
-402,Ontonagon,Independent,'2-7,32.9,-17.14,48.8
-403,Harbor Beach,Big Thumb Conference - Black,'1-8,32.8,-17.19,48.9
-404,L'Anse,Western Peninsula Athletic Conference - Iron,'4-6,32.8,-17.24,42.0
-405,Redford Westfield,Charter School Conference - Silver,'3-5,32.7,-17.28,34.4
-406,Walled Lake Central,Lakes Valley Conference,'1-8,32.5,-17.49,64.6
-407,Warren Woods-Tower,Macomb Area Conference - Silver,'3-6,32.4,-17.62,38.7
-408,Hillsdale,Lenawee County Athletic Association,'1-8,32.3,-17.65,52.6
-409,Manistique,Western Peninsula Athletic Conference - Iron,'4-5,31.9,-18.07,37.1
-410,Burton Atherton,Genesee Area Conference,'6-4,31.9,-18.11,27.0
-411,Hazel Park,Macomb Area Conference - Silver,'3-6,31.8,-18.24,42.0
-412,Warren Warren-Mott,Macomb Area Conference - White,'1-8,31.7,-18.3,60.1
-413,Grand Rapids Ottawa Hills,Ottawa - Kent Conference - Black,'1-8,31.5,-18.45,52.6
-414,St. Clair Shores Lake Shore,Macomb Area Conference - Gold,'1-8,31.5,-18.47,47.6
-415,Marine City Cardinal Mooney,Catholic League - Intersectional 2,'6-4,31.4,-18.6,30.9
-416,Hartford,Southwestern Athletic Conference - B,'4-5,31.3,-18.74,35.6
-417,Petersburg Summerfield,Great Lakes Football Conference,'3-6,30.6,-19.39,37.8
-418,Flint Kearsley,Flint Metro League - Stripes,'1-8,30.6,-19.41,51.6
-419,Evart,Highland Conference,'3-6,30.5,-19.45,40.5
-420,Livonia Clarenceville,Independent,'4-5,30.5,-19.46,30.9
-421,Flint Hamady,Independent,'2-6,30.1,-19.9,44.9
-422,Onsted,Lenawee County Athletic Association,'1-8,29.9,-20.14,52.9
-423,Beaverton,Jack Pine Conference - II,'4-5,29.8,-20.21,40.5
-424,Kalkaska,Northern Shores Conference,'2-7,29.6,-20.39,43.2
-425,Grand Rapids NorthPointe Christian,Ottawa - Kent Conference - Silver,'2-7,29.3,-20.7,46.4
-426,Jackson Vandercook Lake,Cascades Conference - North,'4-5,28.9,-21.1,34.7
-427,Grayling,Northern Shores Conference,'3-6,28.8,-21.17,42.1
-428,LeRoy Pine River,Highland Conference,'4-5,28.7,-21.29,40.5
-429,Grosse Pointe Woods University Liggett,Catholic League - Intersectional 1,'4-5,28.5,-21.51,38.9
-430,Milan,Huron League,'1-8,28.1,-21.87,50.9
-431,Newaygo,Central State Activities Association - Gold,'2-7,27.8,-22.23,50.6
-432,Benton Harbor,Independent,'2-7,27.7,-22.27,42.0
-433,Morley-Stanwood,Central State Activities Association - Silver,'3-6,27.7,-22.28,30.1
-434,Comstock,Southwestern Athletic Conference - B,'3-6,27.0,-23.0,38.3
-435,Ironwood,Independent,'1-8,26.8,-23.18,49.4
-436,Allegan,Southwestern Athletic Conference - A,'1-6,26.8,-23.19,43.4
-437,Hart,West Michigan Conference - Lakes,'3-6,26.6,-23.36,44.2
-438,Carrollton,Tri - Valley Conference - Blue,'3-6,26.6,-23.45,38.0
-439,Sterling Heights Parkway Christian,Michigan Independent Athletic Conference,'5-5,26.3,-23.71,27.3
-440,Hamtramck,Charter School Conference - Gold,'0-9,26.0,-24.03,55.1
-441,Perry,Central Michigan Athletic Conference,'4-5,25.0,-24.99,32.1
-442,St. Louis,Jack Pine Conference - II,'2-7,24.9,-25.06,37.9
-443,Melvindale,Western Wayne Athletic Conference,'2-7,24.6,-25.36,37.9
-444,Wyoming,Ottawa - Kent Conference - Gold,'0-9,24.6,-25.41,55.8
-445,Benzonia Benzie Central,Northern Michigan Football League,'2-7,24.3,-25.74,37.1
-446,Johannesburg-Lewiston,Northern Michigan Football League,'3-6,23.9,-26.13,37.3
-447,Detroit Pershing,Detroit Public School League - 2,'4-5,23.8,-26.19,33.3
-448,Homer,Big 8 Conference,'1-8,23.3,-26.68,41.8
-449,Standish-Sterling,Jack Pine Conference - I,'1-8,22.9,-27.05,49.4
-450,Stanton Central Montcalm,Central State Activities Association - Silver,'1-8,22.5,-27.48,39.9
-451,Muskegon Catholic Central,Independent,'3-6,22.5,-27.51,39.0
-452,Delton,Southwestern Athletic Conference - A,'1-8,22.4,-27.56,44.2
-453,Niles Brandywine,Lakeland Athletic Conference,'2-7,22.2,-27.85,43.3
-454,Reese,Big Thumb Conference - Black,'0-9,21.8,-28.15,46.6
-455,Tawas City Area,Northern Michigan Football League,'1-8,21.4,-28.62,37.6
-456,Detroit University Prep Science & Math,Independent,'0-9,21.4,-28.64,48.8
-457,Detroit Western,Detroit Public School League - 1,'1-8,21.1,-28.91,48.3
-458,Houghton Lake,Highland Conference,'2-7,20.8,-29.22,39.7
-459,Grandville Calvin Christian,Ottawa - Kent Conference - Silver,'1-8,20.7,-29.32,47.3
-460,Gobles,Southwestern Athletic Conference - B,'1-8,20.7,-29.34,36.8
-461,Iron River West Iron County,Western Peninsula Athletic Conference - Iron,'0-8,19.7,-30.27,34.0
-462,Stockbridge,Big 8 Conference,'2-7,19.7,-30.28,39.5
-463,White Pigeon,Independent,'0-6,19.3,-30.65,36.3
-464,St. Clair Shores South Lake,Macomb Area Conference - Silver,'0-9,19.3,-30.69,49.1
-465,Genesee,Genesee Area Conference,'4-5,18.6,-31.4,22.8
-466,Watervliet,Southwestern Athletic Conference - A,'1-7,18.6,-31.42,43.7
-467,Erie Mason,Great Lakes Football Conference,'1-8,18.4,-31.57,43.7
-468,Hesperia,West Michigan Conference - Rivers,'1-8,18.1,-31.87,41.6
-469,Sault Ste. Marie,Big North Conference,'0-9,17.2,-32.8,51.4
-470,Mt. Clemens,Independent,'3-6,17.1,-32.94,30.8
-471,Detroit University Prep,Independent,'2-7,16.8,-33.24,36.3
-472,Detroit Osborn,Detroit Public School League - 2,'1-8,16.7,-33.3,35.3
-473,Detroit Leadership,Charter School Conference - Silver,'3-6,16.5,-33.46,25.6
-474,Lake City,Highland Conference,'0-9,16.3,-33.71,44.0
-475,Pontiac Arts & Tech,Charter School Conference - Silver,'0-7,16.0,-34.0,30.3
-476,Pontiac,Oakland Activities Association - Gold,'0-9,15.9,-34.15,45.7
-477,Flint International,Genesee Area Conference,'2-7,15.4,-34.63,27.8
-478,Gwinn,Western Peninsula Athletic Conference - Iron,'2-7,15.4,-34.65,37.3
-479,Eastpointe,Macomb Area Conference - Bronze,'0-9,15.2,-34.82,43.4
-480,Dearborn Heights Annapolis,Western Wayne Athletic Conference,'0-9,14.4,-35.57,44.7
-481,Addison,Cascades Conference - South,'1-8,14.4,-35.64,43.9
-482,Detroit Loyola,Catholic League - Intersectional 1,'0-9,13.9,-36.09,50.4
-483,Detroit Northwestern,Detroit Public School League - 2,'1-8,13.4,-36.57,39.7
-484,Melvindale Academy Business & Tech,Charter School Conference - Silver,'1-8,13.1,-36.91,36.2
-485,Sterling Heights,Macomb Area Conference - Gold,'0-9,12.3,-37.7,48.9
-486,Waterford Our Lady of the Lakes,Catholic League - Intersectional 2,'0-9,12.0,-38.02,41.2
-487,Auburn Hills Oakland Christian,Michigan Independent Athletic Conference,'1-8,9.4,-40.64,31.0
-488,Bridgeport,Tri - Valley Conference - Red,'0-9,9.0,-40.97,50.8
-489,Mt. Morris,Mid - Michigan Activities Conference,'0-9,5.9,-44.08,46.7
-490,Mancelona,Northern Michigan Football League,'0-9,5.0,-44.99,39.3
-491,Bath,Central Michigan Athletic Conference,'0-9,3.9,-46.09,43.4
-492,White Cloud,Central State Activities Association - Silver,'0-9,3.6,-46.45,37.9
-493,Flint,Genesee Area Conference,'0-9,2.8,-47.25,28.8
-494,Pinconning,Jack Pine Conference - II,'1-7,2.6,-47.4,31.7
-495,Flint Beecher,Genesee Area Conference,'1-8,2.3,-47.74,28.7
-496,Detroit Douglass,Detroit Public School League - 2,'0-9,1.7,-48.34,33.0
-497,East Jackson,Big 8 Conference,'0-9,1.2,-48.83,41.4
-498,Carson City-Crystal,Independent,'0-9,0.1,-49.92,32.4
+1,Novi Detroit Catholic Central,Catholic League - Central,'13-1,120.8,70.85,93.1
+2,Orchard Lake St. Mary's,Catholic League - Central,'11-3,112.7,62.66,88.9
+3,East Kentwood,Ottawa - Kent Conference - Red,'12-1,108.1,58.12,84.1
+4,Clarkston,Oakland Activities Association - Red,'10-2,104.3,54.31,85.3
+5,Harper Woods,Oakland Activities Association - Blue,'12-2,102.8,52.77,76.8
+6,Romeo,Macomb Area Conference - Red,'13-1,100.2,50.15,79.7
+7,DeWitt,Capital Area Activities Conference - Blue,'10-3,99.8,49.76,73.5
+8,Grand Rapids Kenowa Hills,River Cities Alliance,'12-2,99.7,49.73,73.1
+9,Muskegon Mona Shores,Ottawa - Kent Conference - Green,'12-2,98.8,48.81,81.7
+10,Oxford,Oakland Activities Association - Red,'8-3,98.7,48.7,84.8
+11,Saline,Southeastern Conference - Red,'10-1,97.1,47.11,65.1
+12,Grand Blanc,Saginaw Valley League - South,'10-1,96.5,46.45,74.2
+13,Byron Center,Ottawa - Kent Conference - Green,'9-3,95.9,45.92,80.7
+14,Zeeland West,Ottawa - Kent Conference - Gold,'11-3,95.1,45.13,74.3
+15,Rockford,Ottawa - Kent Conference - Red,'5-5,94.6,44.61,84.9
+16,Grosse Pointe South,Macomb Area Conference - Red,'11-2,94.6,44.6,67.5
+17,Portage Central,Southwestern Michigan Athletic Conf. - A,'10-2,94.6,44.56,72.8
+18,Birmingham Brother Rice,Catholic League - Central,'9-3,94.1,44.06,88.0
+19,Dearborn Divine Child,Catholic League - AA,'13-1,93.8,43.81,75.5
+20,Hudsonville,Ottawa - Kent Conference - Red,'6-4,93.2,43.18,83.9
+21,Grand Rapids South Christian,Ottawa - Kent Conference - Gold,'11-2,93.0,43.02,75.5
+22,Detroit Cass Tech,Detroit Public School League - 1,'12-1,92.6,42.62,61.3
+23,Chelsea,Southeastern Conference - White,'12-1,92.5,42.55,65.0
+24,South Lyon,Lakes Valley Conference,'9-3,92.5,42.52,70.5
+25,Davison,Saginaw Valley League - South,'7-3,92.2,42.18,75.3
+26,Ithaca,Tri - Valley Conference - Blue,'13-1,92.2,42.17,56.9
+27,Rochester Hills Stoney Creek,Oakland Activities Association - White,'9-3,91.1,41.11,69.0
+28,Jackson Lumen Christi,Catholic League - AA,'12-2,91.0,41.05,72.8
+29,Goodrich,Flint Metro League - Stars,'11-1,91.0,41.02,61.2
+30,Grand Ledge,Capital Area Activities Conference - Blue,'10-1,89.6,39.57,68.5
+31,Caledonia,Ottawa - Kent Conference - Red,'9-2,89.5,39.48,82.2
+32,Mason,Capital Area Activities Conference - Red,'10-2,89.1,39.07,69.5
+33,Howell,Kensington Lakes Activities Association - Gold,'9-1,88.9,38.87,69.8
+34,Detroit Martin Luther King,Detroit Public School League - 1,'7-4,88.0,37.98,71.2
+35,St. Joseph,Southwestern Michigan Athletic Conf. - B,'8-3,87.1,37.11,68.5
+36,Grand Rapids West Catholic,Ottawa - Kent Conference - White,'12-2,86.8,36.85,72.5
+37,Edwardsburg,Wolverine B Conference,'10-1,86.3,36.35,63.8
+38,Hartland,Kensington Lakes Activities Association - Gold,'7-3,86.1,36.14,68.7
+39,Middleville,Ottawa - Kent Conference - Black,'8-4,86.1,36.13,71.1
+40,Frankenmuth,Tri - Valley Conference - Red,'12-2,86.1,36.07,59.6
+41,Milford,Lakes Valley Conference,'11-2,86.0,36.01,69.6
+42,Hudson,Lenawee County Athletic Association,'12-2,85.5,35.47,56.0
+43,Lowell,River Cities Alliance,'6-4,84.8,34.82,70.2
+44,Warren De La Salle,Catholic League - Central,'7-5,84.0,34.04,85.8
+45,Coopersville,River Cities Alliance,'9-2,83.8,33.82,72.3
+46,Northville,Kensington Lakes Activities Association - Black,'9-3,83.8,33.77,72.2
+47,Portland,Capital Area Activities Conference - White,'11-1,83.5,33.46,67.8
+48,Walled Lake Western,Lakes Valley Conference,'7-3,83.4,33.36,66.4
+49,Midland Dow,Saginaw Valley League - North,'8-3,83.2,33.23,70.4
+50,Beal City,Highland Conference,'14-0,83.1,33.11,51.1
+51,Macomb Dakota,Macomb Area Conference - Red,'5-5,83.1,33.07,79.3
+52,Mt. Pleasant,Saginaw Valley League - North,'10-2,83.0,33.02,67.8
+53,Paw Paw,Wolverine B Conference,'8-2,82.9,32.9,63.1
+54,Lake Orion,Oakland Activities Association - Red,'4-6,82.5,32.45,80.4
+55,Brighton,Kensington Lakes Activities Association - Gold,'5-5,82.3,32.28,71.3
+56,Grandville,Ottawa - Kent Conference - Red,'5-6,82.2,32.15,86.4
+57,Hudsonville Unity Christian,Ottawa - Kent Conference - Gold,'7-5,81.2,31.19,72.8
+58,Muskegon,Ottawa - Kent Conference - Green,'4-6,80.8,30.75,81.8
+59,Belleville,Kensington Lakes Activities Association - Black,'6-4,80.7,30.7,69.9
+60,Rochester Adams,Oakland Activities Association - Red,'7-4,80.3,30.28,81.7
+61,Clinton,Lenawee County Athletic Association,'9-2,80.2,30.16,54.7
+62,Menominee,Western Peninsula Athletic Conference - Copper,'11-2,80.0,30.05,56.7
+63,Pewamo-Westphalia,Central Michigan Athletic Conference,'10-1,79.7,29.65,53.0
+64,South Lyon East,Lakes Valley Conference,'8-3,79.6,29.57,70.7
+65,Holland West Ottawa,Ottawa - Kent Conference - Red,'2-7,79.4,29.4,82.0
+66,East Grand Rapids,Ottawa - Kent Conference - Black,'6-4,78.9,28.87,72.5
+67,Grand Rapids Catholic Central,Ottawa - Kent Conference - Black,'8-3,78.7,28.67,69.3
+68,West Branch Ogemaw Heights,Jack Pine Conference - I,'10-3,77.8,27.79,56.8
+69,Kingsley,Northern Shores Conference,'12-1,77.5,27.51,51.4
+70,Sanford Meridian,Jack Pine Conference - II,'11-1,77.5,27.48,50.0
+71,Saginaw Heritage,Saginaw Valley League - South,'6-4,76.9,26.94,75.2
+72,Dearborn Fordson,Kensington Lakes Activities Association - Black,'8-3,76.7,26.74,67.6
+73,Grand Rapids Forest Hills Eastern,Ottawa - Kent Conference - White,'9-2,76.7,26.68,63.5
+74,Millington,Big Thumb Conference - White,'10-1,76.3,26.35,53.0
+75,Birmingham Detroit Country Day,Catholic League - AA,'9-4,75.9,25.91,60.8
+76,Grand Rapids Christian,Ottawa - Kent Conference - White,'4-6,75.8,25.85,77.7
+77,Vicksburg,Wolverine B Conference,'7-3,75.7,25.66,63.2
+78,River Rouge,Independent,'0-9,75.2,25.22,91.4
+79,Hastings,Interstate Eight Athletic Conference,'7-3,75.0,24.99,63.6
+80,St. Johns,Capital Area Activities Conference - Red,'8-3,74.7,24.66,56.9
+81,Birmingham Groves,Oakland Activities Association - Blue,'5-5,74.5,24.45,71.8
+82,Traverse City West,Saginaw Valley League - North,'6-4,74.4,24.43,74.4
+83,Lake Odessa Lakewood,Capital Area Activities Conference - White,'8-2,74.2,24.15,57.0
+84,Spring Lake,Ottawa - Kent Conference - White,'5-5,74.1,24.12,73.5
+85,Marshall,Interstate Eight Athletic Conference,'8-2,74.0,24.02,59.8
+86,Elkton-Pigeon-Bay Port,Big Thumb Conference - White,'8-3,73.8,23.75,56.9
+87,Detroit Edison,Charter School Conference - Gold,'10-2,73.7,23.69,59.5
+88,Cedar Springs,River Cities Alliance,'4-5,73.3,23.3,69.0
+89,North Farmington,Lakes Valley Conference,'7-4,73.2,23.2,66.4
+90,Olivet,Capital Area Activities Conference - White,'7-4,73.1,23.13,57.4
+91,Adrian,Southeastern Conference - White,'9-2,73.1,23.09,56.4
+92,Ecorse,Charter School Conference - Gold,'9-2,73.0,23.05,50.0
+93,Almont,Blue Water Area Conference,'13-1,73.0,22.96,56.1
+94,Monroe St. Mary Catholic,Huron League,'9-2,72.9,22.89,54.8
+95,Saginaw Swan Valley,Tri - Valley Conference - Red,'10-2,72.8,22.85,56.5
+96,Ferndale,Oakland Activities Association - Gold,'7-3,72.8,22.79,50.2
+97,Gibraltar Carlson,Downriver League,'10-1,72.4,22.43,53.0
+98,Fenton,Flint Metro League - Stripes,'8-3,72.4,22.36,64.7
+99,Stevensville Lakeshore,Southwestern Michigan Athletic Conf. - B,'9-2,72.1,22.06,65.7
+100,Rochester,Oakland Activities Association - White,'7-4,72.0,22.05,68.9
+101,Ubly,Big Thumb Conference - Black,'8-4,71.9,21.91,57.6
+102,St. Clair Shores Lakeview,Macomb Area Conference - White,'8-3,71.8,21.77,65.3
+103,Traverse City Central,Saginaw Valley League - North,'4-6,71.6,21.63,70.4
+104,Portage Northern,Southwestern Michigan Athletic Conf. - A,'5-6,71.5,21.47,73.4
+105,Woodhaven,Downriver League,'7-3,71.4,21.42,55.4
+106,Ottawa Lake Whiteford,Great Lakes Football Conference,'11-3,71.2,21.23,49.7
+107,Linden,Flint Metro League - Stripes,'6-4,70.9,20.89,60.2
+108,Mt. Clemens Chippewa Valley,Macomb Area Conference - Red,'4-5,70.8,20.85,73.8
+109,Temperance Bedford,Southeastern Conference - Red,'8-3,70.7,20.7,64.2
+110,Niles,Wolverine B Conference,'4-6,70.6,20.56,69.2
+111,Hopkins,Ottawa - Kent Conference - Silver,'9-2,70.5,20.5,51.2
+112,Kingsford,Western Peninsula Athletic Conference - Copper,'10-1,70.4,20.44,55.1
+113,Lansing Sexton,Capital Area Activities Conference - White,'6-4,70.1,20.14,57.9
+114,New Baltimore Anchor Bay,Macomb Area Conference - White,'5-5,70.1,20.08,64.8
+115,Macomb Lutheran North,Blue Water Area Conference,'10-2,70.0,20.01,57.2
+116,Hamilton,Ottawa - Kent Conference - White,'3-6,69.8,19.84,73.6
+117,Roseville,Macomb Area Conference - White,'4-6,69.6,19.56,71.1
+118,Cadillac,Big North Conference,'8-3,69.2,19.21,55.6
+119,Petoskey,Big North Conference,'6-4,68.8,18.82,55.2
+120,Port Huron,Macomb Area Conference - Blue,'10-1,68.6,18.63,47.9
+121,Trenton,Downriver League,'5-5,68.6,18.6,61.6
+122,Negaunee,Western Peninsula Athletic Conference - Copper,'7-5,68.5,18.55,58.4
+123,Grand Haven,Ottawa - Kent Conference - Red,'4-5,68.4,18.38,83.1
+124,Birmingham Seaholm,Oakland Activities Association - Blue,'5-5,68.4,18.37,67.6
+125,Dearborn,Kensington Lakes Activities Association - Gold,'5-5,68.3,18.31,68.2
+126,Big Rapids,Central State Activities Association - Gold,'5-5,67.9,17.92,64.6
+127,Battle Creek Harper Creek,Interstate Eight Athletic Conference,'6-4,67.7,17.69,61.5
+128,Midland,Saginaw Valley League - North,'4-6,67.6,17.58,71.8
+129,Utica,Macomb Area Conference - White,'6-4,67.3,17.33,59.9
+130,Napoleon,Cascades Conference - South,'9-2,67.2,17.21,46.9
+131,Monroe Jefferson,Huron League,'11-2,67.2,17.19,57.4
+132,Berrien Springs,Lakeland Athletic Conference,'10-2,66.9,16.91,52.6
+133,New Lothrop,Mid - Michigan Activities Conference,'11-2,66.9,16.9,42.9
+134,McBain,Highland Conference,'7-3,66.9,16.9,48.7
+135,Ravenna,West Michigan Conference - Rivers,'10-3,66.9,16.87,55.5
+136,Grand Rapids Forest Hills Northern,Ottawa - Kent Conference - Green,'4-5,66.8,16.75,71.6
+137,Farmington,Lakes Valley Conference,'4-5,66.4,16.37,64.0
+138,Muskegon Reeths-Puffer,Ottawa - Kent Conference - Green,'4-5,66.3,16.34,67.0
+139,Grand Rapids Forest Hills Central,Ottawa - Kent Conference - Gold,'3-6,66.3,16.29,73.4
+140,Charlevoix,Northern Shores Conference,'8-3,66.2,16.21,47.5
+141,Ann Arbor Gabriel Richard,Catholic League - AA,'5-5,66.1,16.11,51.1
+142,Romulus Summit,Charter School Conference - Gold,'8-4,66.1,16.06,53.0
+143,Haslett,Capital Area Activities Conference - Red,'3-6,66.1,16.06,64.5
+144,Oak Park,Oakland Activities Association - Blue,'3-6,66.0,15.99,66.8
+145,Livonia Franklin,Lakes Valley Conference,'9-3,65.7,15.66,59.5
+146,Marquette,Big North Conference,'6-4,65.6,15.58,57.5
+147,East Lansing,Capital Area Activities Conference - Blue,'4-6,65.5,15.47,71.2
+148,Zeeland East,Ottawa - Kent Conference - Gold,'5-5,65.1,15.08,65.8
+149,Unionville-Sebewaing,Big Thumb Conference - Black,'8-3,65.0,14.96,49.5
+150,Traverse City St. Francis,Independent,'7-4,64.7,14.73,60.9
+151,Constantine,Southwestern Athletic Conference - A,'9-2,64.7,14.71,38.3
+152,Remus Chippewa Hills,Central State Activities Association - Gold,'8-3,64.6,14.61,48.9
+153,Muskegon Orchard View,West Michigan Conference - Lakes,'7-3,64.4,14.41,49.1
+154,Bay City Western,Saginaw Valley League - North,'3-6,64.4,14.38,64.8
+155,Fowler,Central Michigan Athletic Conference,'7-4,64.0,14.04,49.0
+156,Ida,Lenawee County Athletic Association,'8-3,64.0,13.95,52.6
+157,Sterling Heights Stevenson,Macomb Area Conference - Red,'1-8,63.8,13.75,76.9
+158,Utica Eisenhower,Macomb Area Conference - Red,'2-7,63.7,13.71,73.0
+159,Redford Thurston,Western Wayne Athletic Conference,'9-2,63.6,13.6,44.3
+160,North Muskegon,West Michigan Conference - Rivers,'10-2,63.2,13.25,52.3
+161,Armada,Blue Water Area Conference,'6-5,63.2,13.22,63.8
+162,Livonia Churchill,Lakes Valley Conference,'5-5,63.2,13.19,64.6
+163,Montrose,Mid - Michigan Activities Conference,'8-3,63.2,13.17,48.1
+164,Troy Athens,Oakland Activities Association - White,'4-5,63.1,13.08,63.1
+165,Riverview,Huron League,'6-3,63.0,13.02,52.5
+166,Holland Christian,Ottawa - Kent Conference - Black,'3-6,62.8,12.78,65.0
+167,Imlay City,Blue Water Area Conference,'8-3,62.6,12.58,56.9
+168,Detroit University of Detroit Jesuit,Catholic League - AA,'4-5,62.3,12.31,75.0
+169,Adrian Madison,Lenawee County Athletic Association,'6-4,62.2,12.18,52.6
+170,Allen Park,Downriver League,'7-3,61.4,11.44,52.1
+171,Freeland,Tri - Valley Conference - Red,'4-5,61.3,11.31,59.1
+172,Belding,Ottawa - Kent Conference - Silver,'9-3,61.2,11.24,52.1
+173,Grand Rapids Northview,Ottawa - Kent Conference - Black,'2-7,61.2,11.21,70.5
+174,Clarkston Everest,Catholic League - Intersectional 1,'10-2,61.0,11.03,32.5
+175,North Branch,Blue Water Area Conference,'4-5,61.0,11.03,58.0
+176,Holly,Flint Metro League - Stripes,'7-3,60.9,10.94,52.7
+177,St. Clair,Macomb Area Conference - Silver,'8-3,60.9,10.93,34.3
+178,Battle Creek Central,Southwestern Michigan Athletic Conf. - B,'6-5,60.9,10.85,66.5
+179,Jenison,Ottawa - Kent Conference - Red,'2-7,60.8,10.75,81.8
+180,Bay City Glenn,Tri - Valley Conference - Red,'4-5,60.7,10.74,53.3
+181,Buchanan,Lakeland Athletic Conference,'7-3,60.7,10.68,40.7
+182,Marine City,Macomb Area Conference - Silver,'11-1,60.5,10.48,39.7
+183,Fremont,West Michigan Conference - Lakes,'7-2,60.4,10.44,46.7
+184,Flushing,Flint Metro League - Stripes,'5-5,60.4,10.42,58.9
+185,Springport,Big 8 Conference,'10-2,60.3,10.31,42.5
+186,Manchester,Cascades Conference - North,'7-3,60.3,10.3,38.9
+187,Fruitport,Ottawa - Kent Conference - Silver,'7-3,60.3,10.26,46.2
+188,Wayland,Ottawa - Kent Conference - White,'2-7,60.2,10.25,70.7
+189,Ludington,West Michigan Conference - Lakes,'8-3,60.1,10.13,59.0
+190,Gladwin,Jack Pine Conference - I,'6-5,59.7,9.66,62.7
+191,Kalamazoo Hackett,Southwestern Athletic Conference - A,'9-1,59.6,9.59,34.6
+192,Madison Heights Madison,Macomb Area Conference - Bronze,'10-3,59.5,9.53,37.1
+193,Sparta,River Cities Alliance,'4-5,59.2,9.23,66.7
+194,Warren Michigan Collegiate,Charter School Conference - Gold,'5-5,58.6,8.59,50.1
+195,Detroit Denby,Detroit Public School League - 2,'7-4,58.6,8.57,33.3
+196,Bark River-Harris,Western Peninsula Athletic Conference - Iron,'9-3,58.5,8.47,45.8
+197,Charlotte,Capital Area Activities Conference - White,'5-4,58.5,8.46,59.0
+198,Calumet,Western Peninsula Athletic Conference - Copper,'6-4,58.3,8.33,53.0
+199,Reed City,Central State Activities Association - Gold,'6-4,58.3,8.3,51.3
+200,New Boston Huron,Huron League,'6-4,58.2,8.21,56.9
+201,Flint Powers,Independent,'7-3,58.1,8.15,39.9
+202,Kent City,Central State Activities Association - Silver,'7-3,58.0,8.05,39.7
+203,Manistee,West Michigan Conference - Rivers,'5-6,58.0,8.04,56.6
+204,Clare,Jack Pine Conference - I,'4-5,57.9,7.9,51.9
+205,Tecumseh,Southeastern Conference - White,'6-4,57.9,7.89,56.7
+206,Monroe,Southeastern Conference - Red,'4-5,57.8,7.84,58.7
+207,Bloomfield Hills,Oakland Activities Association - White,'5-5,57.8,7.8,62.3
+208,Bronson,Big 8 Conference,'7-3,57.5,7.45,38.5
+209,Shepherd,Jack Pine Conference - I,'7-3,57.4,7.35,55.4
+210,Hanover-Horton,Cascades Conference - South,'7-3,56.7,6.73,51.6
+211,West Bloomfield,Oakland Activities Association - Red,'2-7,56.7,6.71,71.6
+212,Okemos,Capital Area Activities Conference - Blue,'5-4,56.7,6.7,59.0
+213,Plymouth,Kensington Lakes Activities Association - Black,'4-6,56.7,6.66,65.4
+214,Dexter,Southeastern Conference - Red,'4-6,56.6,6.63,67.6
+215,Midland Bullock Creek,Jack Pine Conference - I,'6-5,56.6,6.62,54.6
+216,Dearborn Heights Crestwood,Kensington Lakes Activities Association - Gold,'5-5,56.2,6.25,64.4
+217,Flat Rock,Huron League,'3-7,56.0,6.02,57.5
+218,Madison Heights Lamphere,Macomb Area Conference - Gold,'5-5,55.9,5.93,47.2
+219,Coldwater,Interstate Eight Athletic Conference,'6-4,55.8,5.84,59.2
+220,Cass City,Big Thumb Conference - White,'6-4,55.7,5.72,58.8
+221,Canton,Kensington Lakes Activities Association - Black,'3-6,55.3,5.33,59.6
+222,Three Rivers,Wolverine B Conference,'3-6,55.3,5.3,61.2
+223,Flint Carman-Ainsworth,Saginaw Valley League - South,'4-4,55.3,5.29,57.3
+224,Saginaw Michigan Lutheran Seminary,Tri - Valley Conference - Blue,'7-4,55.0,5.05,46.0
+225,East Jordan,Northern Michigan Football League,'8-3,54.8,4.84,40.0
+226,Decatur,Southwestern Athletic Conference - B,'10-1,54.8,4.79,33.0
+227,Cassopolis,Southwestern Athletic Conference - B,'8-2,54.8,4.79,26.2
+228,Durand,Mid - Michigan Activities Conference,'6-4,54.8,4.77,39.7
+229,Williamston,Capital Area Activities Conference - Red,'5-5,54.7,4.74,61.1
+230,Iron Mountain,Western Peninsula Athletic Conference - Iron,'7-3,54.7,4.71,40.0
+231,Holt,Capital Area Activities Conference - Blue,'2-7,54.7,4.69,67.3
+232,Howard City Tri-County,Central State Activities Association - Gold,'5-5,54.6,4.61,53.0
+233,Macomb L'Anse Creuse North,Macomb Area Conference - Blue,'6-4,54.6,4.57,42.0
+234,Parma Jackson County Western,Interstate Eight Athletic Conference,'2-7,54.5,4.54,61.7
+235,Wyoming Godwin Heights,Ottawa - Kent Conference - Silver,'7-3,54.5,4.52,48.0
+236,Kalamazoo Central,Southwestern Michigan Athletic Conf. - A,'3-6,54.1,4.09,61.2
+237,Maple City Glen Lake,Northern Michigan Football League,'8-3,54.0,4.03,34.0
+238,Vassar,Big Thumb Conference - Black,'5-5,53.6,3.64,47.6
+239,White Lake Lakeland,Lakes Valley Conference,'1-8,53.6,3.57,71.8
+240,Detroit East English Village,Detroit Public School League - 1,'7-3,53.5,3.52,33.8
+241,Waterford Mott,Oakland Activities Association - Blue,'5-5,53.4,3.43,59.1
+242,Lapeer,Saginaw Valley League - South,'2-7,53.4,3.4,73.2
+243,Detroit Central,Detroit Public School League - 2,'8-2,53.3,3.32,30.4
+244,Ann Arbor Pioneer,Southeastern Conference - Red,'3-6,53.2,3.24,56.3
+245,Ortonville Brandon,Flint Metro League - Stars,'6-4,52.9,2.88,50.6
+246,Schoolcraft,Southwestern Athletic Conference - A,'8-3,52.7,2.73,40.8
+247,Warren Fitzgerald,Macomb Area Conference - Gold,'6-4,52.4,2.41,40.7
+248,Lake Fenton,Flint Metro League - Stars,'4-5,52.3,2.27,57.9
+249,Comstock Park,Ottawa - Kent Conference - Silver,'4-6,52.1,2.15,51.4
+250,Lincoln Park,Downriver League,'3-6,52.1,2.13,60.2
+251,Caro,Big Thumb Conference - White,'4-5,51.9,1.92,53.9
+252,Mattawan,Southwestern Michigan Athletic Conf. - B,'3-6,51.5,1.51,66.7
+253,Bloomfield Hills Cranbrook-Kingswood,Catholic League - Intersectional 1,'5-4,51.5,1.5,41.8
+254,Brooklyn Columbia Central,Cascades Conference - South,'6-4,51.4,1.42,41.2
+255,Harrison,Jack Pine Conference - II,'8-3,51.4,1.4,35.7
+256,Manton,Highland Conference,'7-3,51.3,1.28,38.1
+257,Whitehall,West Michigan Conference - Lakes,'2-7,51.2,1.24,55.9
+258,Saginaw Valley Lutheran,Tri - Valley Conference - Blue,'6-4,50.9,0.91,46.2
+259,Scottville Mason County Central,West Michigan Conference - Rivers,'5-5,50.5,0.47,45.1
+260,Fowlerville,Capital Area Activities Conference - Red,'3-6,49.9,-0.06,57.8
+261,Detroit Voyageur,Charter School Conference - Gold,'6-4,49.9,-0.08,42.5
+262,Quincy,Big 8 Conference,'5-4,49.9,-0.15,34.2
+263,Grosse Pointe North,Macomb Area Conference - Gold,'6-4,49.8,-0.16,43.3
+264,Jonesville,Cascades Conference - South,'7-5,49.6,-0.41,45.5
+265,Livonia Stevenson,Lakes Valley Conference,'2-7,49.3,-0.66,61.1
+266,Union City,Big 8 Conference,'8-3,49.2,-0.81,33.9
+267,Marysville,Macomb Area Conference - Gold,'6-5,48.8,-1.18,46.6
+268,Burton Bendle,Genesee Area Conference,'9-1,48.8,-1.2,10.1
+269,Jackson,Southeastern Conference - White,'4-5,48.6,-1.36,56.6
+270,Grosse Ile,Huron League,'3-6,48.6,-1.42,51.8
+271,Taylor,Downriver League,'3-6,48.5,-1.55,56.7
+272,Corunna,Flint Metro League - Stars,'4-6,48.4,-1.57,55.1
+273,Elk Rapids,Northern Shores Conference,'6-4,48.1,-1.9,42.5
+274,Lansing Waverly,Capital Area Activities Conference - Blue,'3-6,47.9,-2.13,64.7
+275,Jackson Northwest,Interstate Eight Athletic Conference,'1-8,47.8,-2.16,58.9
+276,Ishpeming Westwood,Western Peninsula Athletic Conference - Copper,'4-5,47.8,-2.25,48.6
+277,Westland Glenn,Kensington Lakes Activities Association - Gold,'2-7,47.7,-2.3,62.5
+278,Kalamazoo Loy Norrix,Southwestern Michigan Athletic Conf. - A,'5-4,47.7,-2.34,52.1
+279,Alma,Tri - Valley Conference - Red,'2-7,47.5,-2.48,56.2
+280,Shelby,West Michigan Conference - Rivers,'4-5,47.4,-2.58,39.2
+281,Lansing Catholic,Capital Area Activities Conference - White,'2-7,47.3,-2.68,63.5
+282,Gaylord,Big North Conference,'4-5,47.3,-2.72,53.8
+283,Sandusky,Big Thumb Conference - White,'3-6,47.3,-2.73,49.3
+284,Plymouth Salem,Kensington Lakes Activities Association - Black,'4-5,47.2,-2.8,57.0
+285,Richmond,Blue Water Area Conference,'0-9,47.0,-3.0,58.8
+286,Mt. Pleasant Sacred Heart,Independent,'6-4,47.0,-3.04,38.8
+287,Muskegon Oakridge,West Michigan Conference - Lakes,'2-7,46.9,-3.13,56.2
+288,Pinckney,Southeastern Conference - White,'2-7,46.9,-3.13,56.2
+289,Harbor Springs,Northern Michigan Football League,'8-2,46.8,-3.17,31.1
+290,Wyandotte,Downriver League,'2-7,46.8,-3.2,58.6
+291,Saginaw Nouvel,Tri - Valley Conference - Blue,'5-5,46.5,-3.52,45.0
+292,Alpena,Big North Conference,'2-7,46.4,-3.56,53.8
+293,Montague,West Michigan Conference - Lakes,'2-7,46.3,-3.72,56.5
+294,Ypsilanti,Southeastern Conference - White,'3-6,46.2,-3.82,55.9
+295,Otsego,Wolverine B Conference,'3-6,45.9,-4.07,62.6
+296,Ovid-Elsie,Mid - Michigan Activities Conference,'4-5,45.9,-4.14,46.2
+297,Plainwell,Wolverine B Conference,'2-7,45.8,-4.18,58.5
+298,Sturgis,Wolverine B Conference,'3-6,45.7,-4.28,61.4
+299,Royal Oak Shrine,Catholic League - Intersectional 2,'9-2,45.5,-4.55,22.8
+300,Saranac,Central Michigan Athletic Conference,'7-3,45.3,-4.67,28.7
+301,Pontiac Notre Dame,Independent,'5-5,45.3,-4.72,41.8
+302,Clio,Flint Metro League - Stars,'4-5,45.1,-4.94,41.3
+303,Detroit Cody,Detroit Public School League - 2,'8-2,45.0,-5.02,24.4
+304,Algonac,Macomb Area Conference - Bronze,'6-4,44.9,-5.11,36.7
+305,Houghton,Western Peninsula Athletic Conference - Copper,'2-7,44.8,-5.16,53.9
+306,Swartz Creek,Flint Metro League - Stripes,'3-6,44.5,-5.48,51.5
+307,Escanaba,Big North Conference,'4-5,44.3,-5.71,52.6
+308,Holland,Ottawa - Kent Conference - Silver,'4-5,44.2,-5.84,46.0
+309,Lawton,Southwestern Athletic Conference - A,'5-5,44.1,-5.92,35.5
+310,Parchment,Southwestern Athletic Conference - A,'5-4,43.9,-6.07,38.5
+311,Birch Run,Mid - Michigan Activities Conference,'4-5,43.9,-6.1,47.4
+312,Port Huron Northern,Macomb Area Conference - White,'1-8,43.9,-6.12,70.1
+313,Essexville Garber,Tri - Valley Conference - Red,'3-6,43.6,-6.41,50.7
+314,Detroit Mumford,Detroit Public School League - 1,'4-6,43.5,-6.45,43.3
+315,Grant,Central State Activities Association - Gold,'3-6,43.4,-6.56,47.3
+316,Michigan Center,Cascades Conference - North,'4-5,43.3,-6.66,46.1
+317,Croswell-Lexington,Blue Water Area Conference,'2-7,43.2,-6.75,59.5
+318,Carleton Airport,Huron League,'2-7,43.2,-6.81,54.6
+319,Southgate Anderson,Downriver League,'2-7,43.1,-6.89,55.6
+320,Yale,Blue Water Area Conference,'1-8,43.1,-6.91,58.4
+321,Leslie,Cascades Conference - North,'4-6,42.8,-7.22,48.4
+322,Redford Union,Western Wayne Athletic Conference,'5-5,42.6,-7.37,43.4
+323,Vermontville Maple Valley,Big 8 Conference,'5-5,42.5,-7.53,36.8
+324,Romulus,Western Wayne Athletic Conference,'6-3,42.2,-7.8,31.0
+325,Blissfield,Lenawee County Athletic Association,'4-5,42.1,-7.93,40.1
+326,Greenville,River Cities Alliance,'2-7,42.0,-8.01,72.7
+327,Southfield,Oakland Activities Association - Blue,'1-8,41.9,-8.14,66.8
+328,Detroit Southeastern,Detroit Public School League - 1,'6-4,41.8,-8.21,42.6
+329,Bay City Central,Saginaw Valley League - North,'2-7,41.8,-8.22,62.1
+330,Chesaning,Mid - Michigan Activities Conference,'4-5,41.8,-8.25,40.9
+331,Boyne City,Northern Shores Conference,'4-5,41.6,-8.41,45.1
+332,Harbor Beach,Big Thumb Conference - Black,'1-8,41.6,-8.42,58.1
+333,Allendale,River Cities Alliance,'0-9,41.4,-8.57,69.4
+334,Ann Arbor Huron,Southeastern Conference - Red,'1-8,41.2,-8.83,66.2
+335,Frankfort,Northern Michigan Football League,'5-5,40.9,-9.11,29.0
+336,Owosso,Flint Metro League - Stars,'3-6,40.5,-9.45,55.1
+337,Battle Creek Lakeview,Southwestern Michigan Athletic Conf. - A,'1-8,40.0,-10.02,67.7
+338,Eaton Rapids,Capital Area Activities Conference - White,'2-7,39.8,-10.2,59.8
+339,Center Line,Macomb Area Conference - Silver,'5-4,39.5,-10.45,34.0
+340,Dowagiac,Lakeland Athletic Conference,'3-6,39.5,-10.51,45.5
+341,Farwell,Jack Pine Conference - II,'5-4,38.6,-11.38,25.8
+342,Troy,Oakland Activities Association - White,'1-8,38.3,-11.73,58.5
+343,Ionia,Capital Area Activities Conference - White,'0-9,38.2,-11.78,64.6
+344,Hancock,Western Peninsula Athletic Conference - Iron,'4-5,37.9,-12.15,37.0
+345,Grand Rapids Union,Ottawa - Kent Conference - Green,'1-8,37.7,-12.3,66.1
+346,Allen Park Cabrini,Catholic League - Intersectional 2,'5-5,37.6,-12.43,35.9
+347,Oscoda,Northern Michigan Football League,'6-4,37.5,-12.51,36.8
+348,Dundee,Lenawee County Athletic Association,'2-7,37.1,-12.85,57.9
+349,Whitmore Lake,Michigan Independent Athletic Conference,'6-4,36.9,-13.14,31.5
+350,Lansing Everett,Capital Area Activities Conference - Blue,'0-9,36.5,-13.46,70.0
+351,Wayne Memorial,Kensington Lakes Activities Association - Gold,'0-9,36.5,-13.46,62.5
+352,Wyoming Kelloggsville,Ottawa - Kent Conference - Silver,'3-6,36.5,-13.53,45.9
+353,Gladstone,Western Peninsula Athletic Conference - Copper,'1-8,36.2,-13.79,53.0
+354,Dearborn Edsel Ford,Downriver League,'3-6,36.2,-13.81,55.2
+355,Saugatuck,Southwestern Athletic Conference - B,'6-4,36.0,-13.97,33.6
+356,Galesburg-Augusta,Southwestern Athletic Conference - B,'7-3,35.9,-14.08,30.2
+357,Novi,Kensington Lakes Activities Association - Black,'1-8,35.2,-14.84,66.1
+358,Saginaw,Saginaw Valley League - South,'0-9,35.1,-14.89,68.1
+359,Hemlock,Tri - Valley Conference - Blue,'3-6,34.6,-15.4,39.6
+360,Walled Lake Northern,Lakes Valley Conference,'1-8,34.5,-15.52,58.9
+361,Hillsdale,Lenawee County Athletic Association,'1-8,34.4,-15.62,56.9
+362,Lansing Eastern,Capital Area Activities Conference - Red,'1-8,34.3,-15.71,55.8
+363,Lakeview,Central State Activities Association - Silver,'5-5,34.3,-15.73,36.0
+364,Battle Creek Pennfield,Interstate Eight Athletic Conference,'1-8,34.0,-16.03,56.2
+365,Mt. Clemens L'Anse Creuse,Macomb Area Conference - Blue,'4-5,33.8,-16.22,42.5
+366,Grass Lake,Cascades Conference - North,'2-7,33.0,-16.98,47.5
+367,Ypsilanti Lincoln,Southeastern Conference - White,'0-9,33.0,-17.05,61.1
+368,Garden City,Western Wayne Athletic Conference,'4-5,32.8,-17.2,39.8
+369,Royal Oak,Oakland Activities Association - Gold,'5-4,32.6,-17.44,37.0
+370,Vestaburg,Independent,'6-4,32.4,-17.57,22.5
+371,Grand Rapids Ottawa Hills,Ottawa - Kent Conference - Black,'1-8,32.3,-17.69,59.8
+372,Otisville LakeVille,Mid - Michigan Activities Conference,'2-7,32.0,-17.97,39.3
+373,Detroit Community,Charter School Conference - Silver,'7-2,31.8,-18.2,7.6
+374,Clawson,Macomb Area Conference - Bronze,'6-4,31.7,-18.26,32.8
+375,Ann Arbor Skyline,Southeastern Conference - Red,'1-8,31.7,-18.31,53.8
+376,Dearborn Heights Robichaud,Western Wayne Athletic Conference,'5-5,31.5,-18.51,27.8
+377,Onsted,Lenawee County Athletic Association,'1-8,30.9,-19.05,57.3
+378,New Haven,Macomb Area Conference - Bronze,'6-4,30.8,-19.19,24.0
+379,Mt. Clemens Clintondale,Macomb Area Conference - Silver,'3-7,30.8,-19.19,41.0
+380,South Haven,Southwestern Athletic Conference - A,'3-6,30.4,-19.57,39.8
+381,Centreville,Southwestern Athletic Conference - B,'2-7,29.8,-20.25,36.7
+382,Sand Creek,Great Lakes Football Conference,'5-5,29.2,-20.83,37.6
+383,Utica Ford,Macomb Area Conference - Blue,'3-6,28.9,-21.08,31.6
+384,Evart,Highland Conference,'3-6,28.5,-21.51,42.1
+385,Laingsburg,Central Michigan Athletic Conference,'3-5,28.5,-21.54,27.9
+386,Harper Woods Chandler Park,Charter School Conference - Gold,'3-5,28.2,-21.75,44.5
+387,Hart,West Michigan Conference - Lakes,'3-6,28.0,-22.01,47.7
+388,L'Anse,Western Peninsula Athletic Conference - Iron,'4-6,27.9,-22.1,37.5
+389,Flint New Standard,Genesee Area Conference,'5-5,27.9,-22.14,26.9
+390,Berkley,Oakland Activities Association - Gold,'3-6,27.8,-22.24,45.7
+391,Reading,Big 8 Conference,'4-5,27.7,-22.32,29.6
+392,Beaverton,Jack Pine Conference - II,'4-5,27.6,-22.41,40.2
+393,Detroit Renaissance,Detroit Public School League - 1,'2-7,27.5,-22.52,51.3
+394,Newaygo,Central State Activities Association - Gold,'2-7,27.4,-22.58,53.2
+395,Walled Lake Central,Lakes Valley Conference,'1-8,27.4,-22.63,67.1
+396,Reese,Big Thumb Conference - Black,'0-9,27.4,-22.63,54.9
+397,Kalkaska,Northern Shores Conference,'2-7,27.1,-22.87,43.7
+398,Grand Rapids NorthPointe Christian,Ottawa - Kent Conference - Silver,'2-7,26.7,-23.31,45.9
+399,LeRoy Pine River,Highland Conference,'4-5,26.4,-23.62,41.6
+400,Jackson Vandercook Lake,Cascades Conference - North,'4-5,26.1,-23.85,33.5
+401,Grayling,Northern Shores Conference,'3-6,26.1,-23.89,43.9
+402,Madison Heights Bishop Foley,Catholic League - Intersectional 2,'5-4,25.7,-24.3,18.9
+403,Detroit Communications/Media Arts,Detroit Public School League - 2,'5-5,25.1,-24.86,32.4
+404,Fraser,Macomb Area Conference - Blue,'1-8,25.1,-24.86,47.2
+405,Warren Warren-Mott,Macomb Area Conference - White,'1-8,24.9,-25.08,59.8
+406,Wyoming,Ottawa - Kent Conference - Gold,'0-9,24.8,-25.18,63.5
+407,Auburn Hills Avondale,Oakland Activities Association - Gold,'3-6,24.8,-25.19,38.7
+408,Coloma,Southwestern Athletic Conference - A,'3-6,24.7,-25.29,34.5
+409,Milan,Huron League,'1-8,24.6,-25.45,50.4
+410,Detroit Henry Ford,Detroit Public School League - 1,'3-6,24.5,-25.5,36.8
+411,Flint Kearsley,Flint Metro League - Stripes,'1-8,24.0,-26.01,50.4
+412,Warren Cousino,Macomb Area Conference - Blue,'2-7,23.3,-26.69,44.1
+413,Detroit Lincoln-King,Independent,'4-5,23.1,-26.89,21.3
+414,Morley-Stanwood,Central State Activities Association - Silver,'3-6,22.1,-27.92,26.3
+415,Warren Lincoln,Macomb Area Conference - Bronze,'2-7,22.0,-28.0,35.4
+416,Homer,Big 8 Conference,'1-8,20.4,-29.62,40.4
+417,Carrollton,Tri - Valley Conference - Blue,'3-6,20.3,-29.7,36.5
+418,Comstock,Southwestern Athletic Conference - B,'3-6,19.9,-30.08,35.8
+419,Hartford,Southwestern Athletic Conference - B,'4-5,19.9,-30.1,25.6
+420,Hamtramck,Charter School Conference - Gold,'0-9,19.6,-30.38,57.3
+421,St. Louis,Jack Pine Conference - II,'2-7,19.5,-30.49,35.2
+422,Benton Harbor,Independent,'2-7,19.3,-30.69,37.0
+423,Waterford Kettering,Oakland Activities Association - Gold,'2-7,19.2,-30.75,35.7
+424,Southfield Bradford,Charter School Conference - Silver,'7-4,19.2,-30.76,13.8
+425,Rochester Hills Lutheran Northwest,Michigan Independent Athletic Conference,'3-6,18.6,-31.35,23.1
+426,Hazel Park,Macomb Area Conference - Silver,'3-6,17.5,-32.54,31.8
+427,Johannesburg-Lewiston,Northern Michigan Football League,'3-6,17.4,-32.63,33.1
+428,Standish-Sterling,Jack Pine Conference - I,'1-8,17.0,-32.95,52.0
+429,Petersburg Summerfield,Great Lakes Football Conference,'3-6,17.0,-33.05,25.7
+430,Houghton Lake,Highland Conference,'2-7,16.9,-33.08,41.1
+431,Marine City Cardinal Mooney,Catholic League - Intersectional 2,'6-4,16.8,-33.19,17.2
+432,Stanton Central Montcalm,Central State Activities Association - Silver,'1-8,16.7,-33.26,39.1
+433,Perry,Central Michigan Athletic Conference,'4-5,16.4,-33.63,26.4
+434,Manistique,Western Peninsula Athletic Conference - Iron,'4-5,16.2,-33.78,31.2
+435,Flint Hamady,Independent,'2-6,16.1,-33.92,34.1
+436,St. Clair Shores Lake Shore,Macomb Area Conference - Gold,'1-8,16.1,-33.93,37.5
+437,Westland Lutheran,Michigan Independent Athletic Conference,'6-3,15.9,-34.09,16.5
+438,Grandville Calvin Christian,Ottawa - Kent Conference - Silver,'1-8,14.7,-35.3,47.6
+439,Warren Woods-Tower,Macomb Area Conference - Silver,'3-6,14.6,-35.39,27.2
+440,Grosse Pointe Woods University Liggett,Catholic League - Intersectional 1,'4-5,14.1,-35.88,29.1
+441,Burton Atherton,Genesee Area Conference,'6-4,14.0,-35.98,10.3
+442,Stockbridge,Big 8 Conference,'2-7,13.6,-36.35,37.8
+443,Hesperia,West Michigan Conference - Rivers,'1-8,13.5,-36.48,41.8
+444,Benzonia Benzie Central,Northern Michigan Football League,'2-7,13.0,-37.02,30.6
+445,Lake City,Highland Conference,'0-9,12.9,-37.06,46.1
+446,Muskegon Catholic Central,Independent,'3-6,12.8,-37.17,34.8
+447,Detroit University Prep Science & Math,Independent,'0-9,12.5,-37.51,45.6
+448,Niles Brandywine,Lakeland Athletic Conference,'2-7,12.4,-37.64,37.6
+449,Redford Westfield,Charter School Conference - Silver,'3-5,11.8,-38.23,17.5
+450,Delton,Southwestern Athletic Conference - A,'1-8,11.3,-38.67,36.0
+451,Sault Ste. Marie,Big North Conference,'0-9,11.1,-38.88,52.1
+452,Tawas City Area,Northern Michigan Football League,'1-8,10.6,-39.37,33.8
+453,Addison,Cascades Conference - South,'1-8,10.2,-39.81,44.0
+454,Livonia Clarenceville,Independent,'4-5,9.4,-40.56,14.4
+455,Sterling Heights Parkway Christian,Michigan Independent Athletic Conference,'5-5,8.3,-41.67,12.3
+456,Gobles,Southwestern Athletic Conference - B,'1-8,8.0,-42.0,26.9
+457,Melvindale,Western Wayne Athletic Conference,'2-7,6.1,-43.87,26.1
+458,St. Clair Shores South Lake,Macomb Area Conference - Silver,'0-9,5.2,-44.78,41.7
+459,Detroit Loyola,Catholic League - Intersectional 1,'0-9,5.0,-44.98,45.8
+460,Gwinn,Western Peninsula Athletic Conference - Iron,'2-7,4.6,-45.4,33.2
+461,Watervliet,Southwestern Athletic Conference - A,'1-7,4.2,-45.76,34.8
+462,Erie Mason,Great Lakes Football Conference,'1-8,2.3,-47.73,33.6
+463,Detroit Western,Detroit Public School League - 1,'1-8,2.1,-47.88,38.9
+464,Detroit Pershing,Detroit Public School League - 2,'4-5,1.6,-48.44,16.3
+465,Mt. Clemens,Independent,'3-6,1.5,-48.5,19.8
+466,Bridgeport,Tri - Valley Conference - Red,'0-9,0.9,-49.08,55.3
+467,Pontiac,Oakland Activities Association - Gold,'0-9,0.5,-49.49,38.0
+468,Allegan,Southwestern Athletic Conference - A,'1-6,-0.2,-50.16,28.8
+469,Eastpointe,Macomb Area Conference - Bronze,'0-9,-0.9,-50.88,33.5
+470,Dearborn Heights Annapolis,Western Wayne Athletic Conference,'0-9,-1.8,-51.76,35.4
+471,Detroit University Prep,Independent,'2-7,-2.0,-51.95,24.7
+472,Detroit Osborn,Detroit Public School League - 2,'1-8,-3.5,-53.52,21.8
+473,Mt. Morris,Mid - Michigan Activities Conference,'0-9,-3.6,-53.63,47.6
+474,Bath,Central Michigan Athletic Conference,'0-9,-4.2,-54.19,42.5
+475,Waterford Our Lady of the Lakes,Catholic League - Intersectional 2,'0-9,-4.3,-54.33,30.1
+476,White Cloud,Central State Activities Association - Silver,'0-9,-4.7,-54.72,35.9
+477,Genesee,Genesee Area Conference,'4-5,-5.5,-55.46,3.9
+478,Detroit Northwestern,Detroit Public School League - 2,'1-8,-6.9,-56.89,26.4
+479,Flint International,Genesee Area Conference,'2-7,-8.3,-58.28,12.0
+480,Sterling Heights,Macomb Area Conference - Gold,'0-9,-9.2,-59.18,40.1
+481,East Jackson,Big 8 Conference,'0-9,-10.2,-60.19,39.3
+482,Auburn Hills Oakland Christian,Michigan Independent Athletic Conference,'1-8,-10.9,-60.87,16.5
+483,Mancelona,Northern Michigan Football League,'0-9,-11.0,-60.97,35.7
+484,Iron River West Iron County,Western Peninsula Athletic Conference - Iron,'0-8,-13.1,-63.11,21.6
+485,Detroit Leadership,Charter School Conference - Silver,'3-6,-13.5,-63.5,-0.8
+486,Pinconning,Jack Pine Conference - II,'1-7,-13.6,-63.65,25.4
+487,Melvindale Academy Business & Tech,Charter School Conference - Silver,'1-8,-13.9,-63.89,20.0
+488,Carson City-Crystal,Independent,'0-9,-16.4,-66.39,23.7
+489,White Pigeon,Independent,'0-6,-21.2,-71.15,27.6
+490,Flint Beecher,Genesee Area Conference,'1-8,-21.2,-71.25,13.4
+491,Flint,Genesee Area Conference,'0-9,-21.4,-71.44,12.4
+492,Detroit Douglass,Detroit Public School League - 2,'0-9,-21.9,-71.9,17.2
+493,Pontiac Arts & Tech,Charter School Conference - Silver,'0-7,-30.2,-80.18,0.5
+494,Richland Gull Lake,Independent,'0-4,50.0,0.0,50.0
+1,Montabella,Central Michigan - Blue (8 Man),'12-0,122.3,72.33,77.0
+2,Mendon,Southern Central - Red (8 Man),'12-1,106.0,56.03,75.5
+3,Merrill,Central Michigan - Blue (8 Man),'9-2,105.6,55.59,79.1
+4,St. Patrick,Central Michigan - Red (8 Man),'9-1,101.6,51.64,70.8
+5,St. Mary Cathedral,Bridge Alliance - Valley (8 Man),'12-0,99.0,49.0,61.2
+6,Pickford,Bridge Alliance - Straits (8 Man),'7-3,94.5,44.51,82.8
+7,Lake Linden-Hubbell,Great Lakes - West (8 Man),'10-1,93.7,43.68,73.6
+8,Ishpeming,Great Lakes - West (8 Man),'8-3,92.9,42.86,73.4
+9,Climax-Scotts,Southern Central - Red (8 Man),'8-3,89.2,39.17,77.1
+10,North Central,Great Lakes - West (8 Man),'7-3,89.2,39.15,74.7
+11,Deckerville,Big Thumb - Gold (8 Man),'11-2,88.2,38.2,67.2
+12,Sacred Heart Academy,Southwestern Michigan - Red (8 Man),'7-2,88.0,38.04,70.1
+13,Britton Deerfield,Southern Central - White (8 Man),'9-3,87.1,37.09,63.6
+14,Marion,West Michigan (8 Man),'8-1,86.5,36.46,42.9
+15,Concord,Southern Central - White (8 Man),'6-4,86.3,36.32,69.7
+16,St. Ignace,Bridge Alliance - Straits (8 Man),'8-2,85.4,35.41,64.1
+17,Colon,Southern Central - Red (8 Man),'10-2,84.7,34.72,68.3
+18,Dryden,Big Thumb - Gold (8 Man),'10-1,84.7,34.67,58.8
+19,Bridgman,Southwestern Michigan - Red (8 Man),'7-2,84.6,34.57,65.7
+20,Breckenridge,Central Michigan - Blue (8 Man),'5-4,83.1,33.13,79.6
+21,Forest Park,Great Lakes - West (8 Man),'6-3,82.4,32.41,73.4
+22,Marlette,Big Thumb - Blue (8 Man),'7-3,82.2,32.22,54.6
+23,Dansville,8-Man Freelance (8 Man),'7-3,80.2,30.25,78.7
+24,Marcellus,Southwestern Michigan - Red (8 Man),'7-4,79.2,29.23,69.7
+25,Norway,Great Lakes - West (8 Man),'4-5,77.9,27.89,72.5
+26,North Dickinson,Great Lakes - Central (8 Man),'4-4,76.7,26.68,70.2
+27,Lenawee Christian,Southern Central - White (8 Man),'4-6,76.2,26.17,76.6
+28,Rudyard,Bridge Alliance - Straits (8 Man),'7-3,75.5,25.53,68.1
+29,Inland Lakes,Bridge Alliance - Straits (8 Man),'5-4,75.5,25.51,67.8
+30,Fennville,Southwestern Michigan - White (8 Man),'5-3,74.0,24.04,56.6
+31,All Saints Central,Big Thumb - Red (8 Man),'8-2,73.0,23.01,50.3
+32,St. Charles,Central Michigan - Blue (8 Man),'4-5,72.6,22.63,75.3
+33,Martin,Southwestern Michigan - Red (8 Man),'4-5,72.3,22.3,70.4
+34,Fulton,Central Michigan - Red (8 Man),'6-4,70.2,20.16,77.4
+35,Central Lake,Bridge Alliance - Valley (8 Man),'6-3,70.1,20.07,44.6
+36,Kingston,Big Thumb - Gold (8 Man),'5-5,69.8,19.85,69.1
+37,Morrice,Central Michigan - Red (8 Man),'3-6,69.7,19.74,78.4
+38,Brown City,Big Thumb - Blue (8 Man),'4-5,69.5,19.46,58.9
+39,Bessemer,Great Lakes - West (8 Man),'4-5,69.3,19.32,73.5
+40,Mio-Au Sable,North Star - Big Dipper (8 Man),'6-4,69.0,18.98,62.2
+41,Coleman,Central Michigan - Blue (8 Man),'3-6,67.4,17.39,76.7
+42,Litchfield,Southern Central - Blue (8 Man),'8-2,65.3,15.32,44.0
+43,Stephenson,Great Lakes - Central (8 Man),'4-5,64.3,14.35,67.8
+44,Newberry,Bridge Alliance - Straits (8 Man),'3-6,64.2,14.19,65.6
+45,Our Lady of the Lake Catholic,Southwestern Michigan - White (8 Man),'5-3,62.0,11.97,61.5
+46,Whittemore-Prescott,North Star - Big Dipper (8 Man),'6-3,61.3,11.34,39.9
+47,New Buffalo,Southwestern Michigan - White (8 Man),'2-6,60.2,10.23,69.2
+48,Byron,Big Thumb - Gold (8 Man),'5-4,59.8,9.79,52.7
+49,Onekama,West Michigan (8 Man),'6-4,59.5,9.53,56.1
+50,Rogers City,North Star - Big Dipper (8 Man),'6-3,58.7,8.69,41.8
+51,St. Philip Catholic Central,Southern Central - Red (8 Man),'3-5,57.5,7.46,67.5
+52,Ontonagon,Great Lakes - West (8 Man),'2-7,57.2,7.25,73.7
+53,Pittsford,Southern Central - Blue (8 Man),'5-4,55.7,5.7,53.5
+54,Munising,Great Lakes - West (8 Man),'3-6,55.0,4.96,71.2
+55,Peck,Big Thumb - Red (8 Man),'5-4,54.6,4.6,43.0
+56,Copper Island Academy,Great Lakes - Central (8 Man),'4-4,54.1,4.14,54.5
+57,North Huron,Big Thumb - Red (8 Man),'7-3,53.3,3.33,43.5
+58,Bangor,Southwestern Michigan - White (8 Man),'3-6,51.4,1.37,61.6
+59,Morenci,Southern Central - White (8 Man),'4-5,50.4,0.44,63.5
+60,Burr Oak,Southern Central - Blue (8 Man),'4-5,50.2,0.19,50.4
+61,Rapid River,Great Lakes - Central (8 Man),'4-4,49.1,-0.86,57.7
+62,Holton,8-Man Freelance (8 Man),'5-4,48.8,-1.21,49.7
+63,Wright,Great Lakes - West (8 Man),'1-8,48.6,-1.35,73.0
+64,Eau Claire,Southwestern Michigan - Red (8 Man),'1-8,46.6,-3.39,67.9
+65,Hillman,North Star - Little Dipper (8 Man),'4-5,46.1,-3.88,43.9
+66,Potterville,8-Man Freelance (8 Man),'4-4,46.0,-4.05,53.3
+67,Brimley,Bridge Alliance - Straits (8 Man),'3-4,45.5,-4.48,42.9
+68,Waldron,Southern Central - Blue (8 Man),'5-4,45.3,-4.66,40.1
+69,Bellevue,Southern Central - Red (8 Man),'0-8,44.2,-5.83,75.9
+70,Bad Axe,Big Thumb - Blue (8 Man),'3-6,43.0,-6.95,60.0
+71,Mayville,Big Thumb - Gold (8 Man),'2-6,42.8,-7.2,57.9
+72,Southfield Christian,Southern Central - White (8 Man),'3-6,41.3,-8.67,54.5
+73,Onaway,Bridge Alliance - Valley (8 Man),'4-3,41.1,-8.86,40.7
+74,Camden-Frontier,Southern Central - Blue (8 Man),'2-7,37.9,-12.07,49.9
+75,Heston Academy,North Star - Big Dipper (8 Man),'3-5,37.5,-12.55,49.2
+76,Memphis,Big Thumb - Gold (8 Man),'4-5,35.2,-14.84,43.1
+77,Hale,North Star - Little Dipper (8 Man),'5-4,32.7,-17.31,32.8
+78,Merritt Academy,Big Thumb - Blue (8 Man),'3-6,30.9,-19.1,50.2
+79,Superior Central,Great Lakes - Central (8 Man),'2-6,30.1,-19.93,49.6
+80,Akron-Fairgrove,Big Thumb - Red (8 Man),'4-4,29.7,-20.3,31.6
+81,Cedarville,Bridge Alliance - Valley (8 Man),'2-7,29.3,-20.72,54.1
+82,Muskegon Heights,Southwestern Michigan - Red (8 Man),'1-6,28.4,-21.57,63.8
+83,Brethren,West Michigan (8 Man),'3-5,27.1,-22.95,34.1
+84,Engadine,Bridge Alliance - Valley (8 Man),'4-4,27.0,-23.02,32.4
+85,Baldwin,West Michigan (8 Man),'3-6,24.7,-25.3,43.4
+86,Capac,Big Thumb - Blue (8 Man),'1-8,21.9,-28.13,50.9
+87,Bentley,Big Thumb - Gold (8 Man),'1-8,20.3,-29.71,51.1
+88,Mesick,West Michigan (8 Man),'1-7,19.9,-30.07,45.1
+89,Carsonville-Port Sanilac,Big Thumb - Red (8 Man),'1-7,19.7,-30.27,37.8
+90,Bellaire,Bridge Alliance - Valley (8 Man),'2-7,19.7,-30.28,48.6
+91,Atlanta,North Star - Little Dipper (8 Man),'2-7,19.5,-30.53,38.5
+92,Bay City Academy,Big Thumb - Red (8 Man),'2-7,19.4,-30.59,37.8
+93,Alcona,North Star - Big Dipper (8 Man),'1-8,19.4,-30.64,40.9
+94,Bear Lake,West Michigan (8 Man),'3-5,16.7,-33.3,36.9
+95,Tekonsha,Southern Central - Blue (8 Man),'1-8,14.3,-35.67,54.0
+96,Au Gres-Sims,North Star - Little Dipper (8 Man),'3-4,10.9,-39.11,24.2
+97,Suttons Bay,West Michigan (8 Man),'1-6,7.1,-42.88,42.2
+98,North Adams-Jerome,Southern Central - Blue (8 Man),'0-8,5.4,-44.62,50.5
+99,Forest Area,Ski-Valley (8 Man),'1-7,4.8,-45.16,41.4
+100,Pellston,Ski-Valley (8 Man),'0-8,-0.9,-50.91,39.6
+101,Flint Cultural Center Academy,8-Man Freelance (8 Man),'0-9,-8.9,-58.92,39.5
+102,Tri-Unity Christian,Alliance (8 Man),'0-1,54.2,4.21,72.3
+103,Caseville,8-Man Freelance (8 Man),'1-2,2.3,-47.74,7.1

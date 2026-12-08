@@ -9,5 +9,6 @@ User-agent: ClaudeBot
 User-agent: Google-Extended
 Allow: /
 Disallow: /*tab=playbook
+Disallow: /*?*tab=
 
 Sitemap: https://stratagemscout.me/sitemap.xml
