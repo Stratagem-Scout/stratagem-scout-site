@@ -21173,47 +21173,6 @@
       ]
     },
     {
-      "move_key": "2026-27:mi-saginaw-heritage:1",
-      "cycle": "2026-27",
-      "sequence_num": 1,
-      "state": "MI",
-      "team_id": "mi-saginaw-heritage",
-      "team_slug": "saginaw-heritage",
-      "school_name": "Saginaw Heritage",
-      "city": "Saginaw",
-      "division": "D2",
-      "record_2026": "6-4",
-      "power_index_2026": 76.9,
-      "opening_rating": {
-        "score": 77,
-        "grade": "B+",
-        "tier": "Premier"
-      },
-      "status": "open",
-      "departure_reason": "dismissed",
-      "outgoing_coach": {
-        "name": "Joe Osovet",
-        "coach_id": null,
-        "wave1_href": null,
-        "tenure_years": null
-      },
-      "incoming_coach": null,
-      "opened_date": "2026-10-21",
-      "hired_date": null,
-      "reported_date": "2026-10-21",
-      "updated_at": "2026-12-07T21:10:30.279643+00:00",
-      "summary": "Heritage football coach Joe Osovet was fired after nearly five seasons.",
-      "job_posting_url": null,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRDNiOG83ZzBGUTRVNXBSYjliMTdadXlqLU1UQ3gtUzRKbXF5aGdUaFRreWtsNEctZXBzdTZMQlp1TWVMNEYxNjRjU095X1FYRnNULURZbTFpSDN5RGU1T3BmWWlUaXJsVHRyUjZtekVnM3ZOQkpQVldoVW9qaWJ0S0lvd210S0xUYU1z",
-          "title": "Heritage football coach Joe Osovet fired after nearly five seasons - Yahoo Sports",
-          "publisher": "Yahoo Sports",
-          "published_at": "2026-10-21"
-        }
-      ]
-    },
-    {
       "move_key": "2026-27:mi-sparta:1",
       "cycle": "2026-27",
       "sequence_num": 1,
@@ -21753,5 +21712,10 @@
         }
       ]
     }
-  ]
+  ],
+  "total_moves": 480,
+  "open_count": 462,
+  "hired_count": 12,
+  "interim_count": 6,
+  "states_count": 43
 }
